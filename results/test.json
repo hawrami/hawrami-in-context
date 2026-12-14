@@ -1,0 +1,1072 @@
+{
+ "split": "test",
+ "metric": "chrF++ (sacrebleu, word order 2)",
+ "directions": {
+  "hac-en": {
+   "n": 250,
+   "systems": {
+    "C0": {
+     "n": 250,
+     "chrf": 23.95,
+     "bleu": 4.78,
+     "ci95": [
+      22.5,
+      25.49
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 26.09,
+       "bleu": 4.05
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 20.75,
+       "bleu": 3.51
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 24.92,
+       "bleu": 6.47
+      }
+     },
+     "prompt_tokens_mean": 514,
+     "full_minus_this": {
+      "n": 250,
+      "diff": 8.41,
+      "ci95": [
+       6.56,
+       10.32
+      ],
+      "p": 0.0004
+     }
+    },
+    "R128": {
+     "n": 250,
+     "chrf": 33.65,
+     "bleu": 12.04,
+     "ci95": [
+      31.72,
+      35.67
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 33.98,
+       "bleu": 13.25
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 29.84,
+       "bleu": 7.37
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 37.94,
+       "bleu": 15.08
+      }
+     },
+     "prompt_tokens_mean": 129008,
+     "full_minus_this": {
+      "n": 250,
+      "diff": -1.3,
+      "ci95": [
+       -2.92,
+       0.32
+      ],
+      "p": 0.1196
+     }
+    },
+    "T128": {
+     "n": 50,
+     "chrf": 30.62,
+     "bleu": 11.12,
+     "ci95": [
+      26.25,
+      35.6
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 17,
+       "chrf": 27.71,
+       "bleu": 7.5
+      },
+      "Jawaru": {
+       "n": 16,
+       "chrf": 23.01,
+       "bleu": 2.59
+      },
+      "Lhon": {
+       "n": 17,
+       "chrf": 42.8,
+       "bleu": 21.09
+      }
+     },
+     "prompt_tokens_mean": 129876,
+     "full_minus_this": {
+      "n": 50,
+      "diff": 2.14,
+      "ci95": [
+       -0.98,
+       5.27
+      ],
+      "p": 0.1756
+     }
+    },
+    "T512": {
+     "n": 50,
+     "chrf": 31.73,
+     "bleu": 9.31,
+     "ci95": [
+      28.09,
+      35.87
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 17,
+       "chrf": 31.44,
+       "bleu": 8.92
+      },
+      "Jawaru": {
+       "n": 16,
+       "chrf": 26.09,
+       "bleu": 1.72
+      },
+      "Lhon": {
+       "n": 17,
+       "chrf": 38.53,
+       "bleu": 16.17
+      }
+     },
+     "prompt_tokens_mean": 517164,
+     "full_minus_this": {
+      "n": 50,
+      "diff": 1.03,
+      "ci95": [
+       -1.88,
+       3.66
+      ],
+      "p": 0.4747
+     }
+    },
+    "FULL": {
+     "n": 250,
+     "chrf": 32.36,
+     "bleu": 11.31,
+     "ci95": [
+      30.39,
+      34.5
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 33.49,
+       "bleu": 13.34
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 28.82,
+       "bleu": 7.37
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 35.19,
+       "bleu": 13.04
+      }
+     },
+     "prompt_tokens_mean": 3596958
+    },
+    "Glimmer-base": {
+     "n": 250,
+     "chrf": 20.17,
+     "bleu": 2.27,
+     "ci95": [
+      18.85,
+      21.46
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 22.62,
+       "bleu": 3.27
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 16.41,
+       "bleu": 0.45
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 21.61,
+       "bleu": 3.15
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": 12.19,
+      "ci95": [
+       10.19,
+       14.24
+      ],
+      "p": 0.0004
+     }
+    },
+    "Glimmer-v1": {
+     "n": 250,
+     "chrf": 34.74,
+     "bleu": 15.76,
+     "ci95": [
+      32.49,
+      37.22
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 36.93,
+       "bleu": 18.52
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 28.11,
+       "bleu": 8.65
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 39.82,
+       "bleu": 19.86
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": -2.38,
+      "ci95": [
+       -4.37,
+       -0.44
+      ],
+      "p": 0.018
+     }
+    },
+    "Glimmer-v2": {
+     "n": 250,
+     "chrf": 36.34,
+     "bleu": 17.27,
+     "ci95": [
+      34.08,
+      38.67
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 38.78,
+       "bleu": 19.52
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 31.65,
+       "bleu": 13.57
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 38.67,
+       "bleu": 18.53
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": -3.98,
+      "ci95": [
+       -6.05,
+       -1.95
+      ],
+      "p": 0.0004
+     }
+    }
+   },
+   "curve": {
+    "n": 50,
+    "systems": {
+     "C0": {
+      "n": 50,
+      "chrf": 25.14,
+      "bleu": 6.36,
+      "ci95": [
+       22.11,
+       28.58
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 25.96,
+        "bleu": 4.93
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 20.92,
+        "bleu": 2.26
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 28.93,
+        "bleu": 11.41
+       }
+      },
+      "prompt_tokens_mean": 514
+     },
+     "R128": {
+      "n": 50,
+      "chrf": 35.27,
+      "bleu": 13.36,
+      "ci95": [
+       31.21,
+       39.77
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 33.34,
+        "bleu": 13.92
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 29.38,
+        "bleu": 3.86
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 44.49,
+        "bleu": 21.05
+       }
+      },
+      "prompt_tokens_mean": 128909
+     },
+     "T128": {
+      "n": 50,
+      "chrf": 30.62,
+      "bleu": 11.12,
+      "ci95": [
+       26.25,
+       35.6
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 27.71,
+        "bleu": 7.5
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 23.01,
+        "bleu": 2.59
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 42.8,
+        "bleu": 21.09
+       }
+      },
+      "prompt_tokens_mean": 129876
+     },
+     "T512": {
+      "n": 50,
+      "chrf": 31.73,
+      "bleu": 9.31,
+      "ci95": [
+       28.09,
+       35.87
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 31.44,
+        "bleu": 8.92
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 26.09,
+        "bleu": 1.72
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 38.53,
+        "bleu": 16.17
+       }
+      },
+      "prompt_tokens_mean": 517164
+     },
+     "FULL": {
+      "n": 50,
+      "chrf": 32.76,
+      "bleu": 11.02,
+      "ci95": [
+       28.75,
+       37.34
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 34.72,
+        "bleu": 13.64
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 26.19,
+        "bleu": 4.55
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 37.74,
+        "bleu": 14.58
+       }
+      },
+      "prompt_tokens_mean": 3596958
+     },
+     "Glimmer-v2": {
+      "n": 50,
+      "chrf": 37.69,
+      "bleu": 19.11,
+      "ci95": [
+       32.99,
+       43.19
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 40.57,
+        "bleu": 21.14
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 29.64,
+        "bleu": 8.82
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 42.95,
+        "bleu": 25.57
+       }
+      }
+     }
+    }
+   },
+   "exploratory_full_vs_r128": {
+    "variety Hawraman Takht": {
+     "n": 83,
+     "full": 33.5,
+     "r128": 34.0,
+     "full_minus_r128": {
+      "n": 83,
+      "diff": -0.49,
+      "ci95": [
+       -3.47,
+       2.51
+      ],
+      "p": 0.7518
+     }
+    },
+    "variety Jawaru": {
+     "n": 84,
+     "full": 28.8,
+     "r128": 29.8,
+     "full_minus_r128": {
+      "n": 84,
+      "diff": -1.02,
+      "ci95": [
+       -3.09,
+       1.13
+      ],
+      "p": 0.3279
+     }
+    },
+    "variety Lhon": {
+     "n": 83,
+     "full": 35.2,
+     "r128": 37.9,
+     "full_minus_r128": {
+      "n": 83,
+      "diff": -2.75,
+      "ci95": [
+       -5.99,
+       0.51
+      ],
+      "p": 0.0964
+     }
+    },
+    "1 to 6 words": {
+     "n": 62,
+     "full": 32.9,
+     "r128": 33.6,
+     "full_minus_r128": {
+      "n": 62,
+      "diff": -0.69,
+      "ci95": [
+       -4.95,
+       3.72
+      ],
+      "p": 0.7431
+     }
+    },
+    "7 to 11 words": {
+     "n": 123,
+     "full": 30.9,
+     "r128": 33.1,
+     "full_minus_r128": {
+      "n": 123,
+      "diff": -2.19,
+      "ci95": [
+       -4.52,
+       0.11
+      ],
+      "p": 0.062
+     }
+    },
+    "12 or more words": {
+     "n": 65,
+     "full": 33.8,
+     "r128": 34.4,
+     "full_minus_r128": {
+      "n": 65,
+      "diff": -0.53,
+      "ci95": [
+       -3.27,
+       2.19
+      ],
+      "p": 0.6951
+     }
+    }
+   }
+  },
+  "en-hac": {
+   "n": 250,
+   "systems": {
+    "C0": {
+     "n": 250,
+     "chrf": 16.95,
+     "bleu": 0.43,
+     "ci95": [
+      15.93,
+      17.96
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 20.29,
+       "bleu": 0.92
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 13.67,
+       "bleu": 0.29
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 16.02,
+       "bleu": 0.37
+      }
+     },
+     "prompt_tokens_mean": 509,
+     "full_minus_this": {
+      "n": 250,
+      "diff": 8.06,
+      "ci95": [
+       6.94,
+       9.23
+      ],
+      "p": 0.0004
+     }
+    },
+    "R128": {
+     "n": 250,
+     "chrf": 25.81,
+     "bleu": 2.08,
+     "ci95": [
+      24.6,
+      27.12
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 28.32,
+       "bleu": 2.87
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 23.58,
+       "bleu": 1.43
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 24.79,
+       "bleu": 1.81
+      }
+     },
+     "prompt_tokens_mean": 128590,
+     "full_minus_this": {
+      "n": 250,
+      "diff": -0.8,
+      "ci95": [
+       -1.79,
+       0.15
+      ],
+      "p": 0.1032
+     }
+    },
+    "T128": {
+     "n": 50,
+     "chrf": 24.45,
+     "bleu": 1.27,
+     "ci95": [
+      21.75,
+      27.38
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 17,
+       "chrf": 26.52,
+       "bleu": 1.39
+      },
+      "Jawaru": {
+       "n": 16,
+       "chrf": 17.97,
+       "bleu": 1.0
+      },
+      "Lhon": {
+       "n": 17,
+       "chrf": 28.96,
+       "bleu": 3.06
+      }
+     },
+     "prompt_tokens_mean": 129881,
+     "full_minus_this": {
+      "n": 50,
+      "diff": 1.55,
+      "ci95": [
+       -1.55,
+       5.09
+      ],
+      "p": 0.3715
+     }
+    },
+    "T512": {
+     "n": 50,
+     "chrf": 26.72,
+     "bleu": 3.31,
+     "ci95": [
+      23.44,
+      30.72
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 17,
+       "chrf": 32.12,
+       "bleu": 6.57
+      },
+      "Jawaru": {
+       "n": 16,
+       "chrf": 19.37,
+       "bleu": 1.27
+      },
+      "Lhon": {
+       "n": 17,
+       "chrf": 27.37,
+       "bleu": 1.58
+      }
+     },
+     "prompt_tokens_mean": 517169,
+     "full_minus_this": {
+      "n": 50,
+      "diff": -0.73,
+      "ci95": [
+       -2.84,
+       1.23
+      ],
+      "p": 0.4747
+     }
+    },
+    "FULL": {
+     "n": 250,
+     "chrf": 25.01,
+     "bleu": 1.71,
+     "ci95": [
+      23.85,
+      26.2
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 26.79,
+       "bleu": 2.46
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 22.52,
+       "bleu": 0.6
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 25.39,
+       "bleu": 1.93
+      }
+     },
+     "prompt_tokens_mean": 3596964
+    },
+    "Glimmer-base": {
+     "n": 250,
+     "chrf": 2.03,
+     "bleu": 0.09,
+     "ci95": [
+      1.27,
+      2.92
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 3.56,
+       "bleu": 0.13
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 1.5,
+       "bleu": 0.15
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 0.45,
+       "bleu": 0.11
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": 22.98,
+      "ci95": [
+       21.61,
+       24.36
+      ],
+      "p": 0.0004
+     }
+    },
+    "Glimmer-v1": {
+     "n": 250,
+     "chrf": 21.29,
+     "bleu": 1.0,
+     "ci95": [
+      19.61,
+      22.94
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 24.14,
+       "bleu": 1.67
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 18.63,
+       "bleu": 0.74
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 20.39,
+       "bleu": 1.04
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": 3.72,
+      "ci95": [
+       2.17,
+       5.31
+      ],
+      "p": 0.0004
+     }
+    },
+    "Glimmer-v2": {
+     "n": 250,
+     "chrf": 26.17,
+     "bleu": 2.38,
+     "ci95": [
+      24.77,
+      27.64
+     ],
+     "by_variety": {
+      "Hawraman Takht": {
+       "n": 83,
+       "chrf": 29.64,
+       "bleu": 3.8
+      },
+      "Jawaru": {
+       "n": 84,
+       "chrf": 23.67,
+       "bleu": 1.52
+      },
+      "Lhon": {
+       "n": 83,
+       "chrf": 23.95,
+       "bleu": 1.33
+      }
+     },
+     "full_minus_this": {
+      "n": 250,
+      "diff": -1.16,
+      "ci95": [
+       -2.44,
+       0.11
+      ],
+      "p": 0.0752
+     }
+    }
+   },
+   "curve": {
+    "n": 50,
+    "systems": {
+     "C0": {
+      "n": 50,
+      "chrf": 16.41,
+      "bleu": 0.62,
+      "ci95": [
+       14.92,
+       17.99
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 18.79,
+        "bleu": 1.39
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 13.81,
+        "bleu": 0.52
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 16.02,
+        "bleu": 0.73
+       }
+      },
+      "prompt_tokens_mean": 508
+     },
+     "R128": {
+      "n": 50,
+      "chrf": 27.35,
+      "bleu": 1.67,
+      "ci95": [
+       24.59,
+       30.57
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 30.23,
+        "bleu": 2.25
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 22.06,
+        "bleu": 2.32
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 29.29,
+        "bleu": 1.91
+       }
+      },
+      "prompt_tokens_mean": 128453
+     },
+     "T128": {
+      "n": 50,
+      "chrf": 24.45,
+      "bleu": 1.27,
+      "ci95": [
+       21.75,
+       27.38
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 26.52,
+        "bleu": 1.39
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 17.97,
+        "bleu": 1.0
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 28.96,
+        "bleu": 3.06
+       }
+      },
+      "prompt_tokens_mean": 129881
+     },
+     "T512": {
+      "n": 50,
+      "chrf": 26.72,
+      "bleu": 3.31,
+      "ci95": [
+       23.44,
+       30.72
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 32.12,
+        "bleu": 6.57
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 19.37,
+        "bleu": 1.27
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 27.37,
+        "bleu": 1.58
+       }
+      },
+      "prompt_tokens_mean": 517169
+     },
+     "FULL": {
+      "n": 50,
+      "chrf": 25.99,
+      "bleu": 2.96,
+      "ci95": [
+       22.66,
+       29.93
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 30.61,
+        "bleu": 5.59
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 19.14,
+        "bleu": 1.39
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 27.23,
+        "bleu": 1.6
+       }
+      },
+      "prompt_tokens_mean": 3596963
+     },
+     "Glimmer-v2": {
+      "n": 50,
+      "chrf": 28.5,
+      "bleu": 2.3,
+      "ci95": [
+       25.68,
+       31.75
+      ],
+      "by_variety": {
+       "Hawraman Takht": {
+        "n": 17,
+        "chrf": 33.33,
+        "bleu": 3.71
+       },
+       "Jawaru": {
+        "n": 16,
+        "chrf": 22.87,
+        "bleu": 2.31
+       },
+       "Lhon": {
+        "n": 17,
+        "chrf": 27.75,
+        "bleu": 2.13
+       }
+      }
+     }
+    }
+   },
+   "exploratory_full_vs_r128": {
+    "variety Hawraman Takht": {
+     "n": 83,
+     "full": 26.8,
+     "r128": 28.3,
+     "full_minus_r128": {
+      "n": 83,
+      "diff": -1.54,
+      "ci95": [
+       -3.16,
+       -0.01
+      ],
+      "p": 0.0476
+     }
+    },
+    "variety Jawaru": {
+     "n": 84,
+     "full": 22.5,
+     "r128": 23.6,
+     "full_minus_r128": {
+      "n": 84,
+      "diff": -1.06,
+      "ci95": [
+       -2.82,
+       0.59
+      ],
+      "p": 0.2232
+     }
+    },
+    "variety Lhon": {
+     "n": 83,
+     "full": 25.4,
+     "r128": 24.8,
+     "full_minus_r128": {
+      "n": 83,
+      "diff": 0.6,
+      "ci95": [
+       -1.19,
+       2.43
+      ],
+      "p": 0.5263
+     }
+    },
+    "1 to 6 words": {
+     "n": 62,
+     "full": 24.8,
+     "r128": 25.1,
+     "full_minus_r128": {
+      "n": 62,
+      "diff": -0.25,
+      "ci95": [
+       -3.53,
+       2.98
+      ],
+      "p": 0.899
+     }
+    },
+    "7 to 11 words": {
+     "n": 123,
+     "full": 24.5,
+     "r128": 25.4,
+     "full_minus_r128": {
+      "n": 123,
+      "diff": -0.83,
+      "ci95": [
+       -2.2,
+       0.54
+      ],
+      "p": 0.232
+     }
+    },
+    "12 or more words": {
+     "n": 65,
+     "full": 25.7,
+     "r128": 26.6,
+     "full_minus_r128": {
+      "n": 65,
+      "diff": -0.98,
+      "ci95": [
+       -2.45,
+       0.43
+      ],
+      "p": 0.178
+     }
+    }
+   }
+  }
+ }
+}

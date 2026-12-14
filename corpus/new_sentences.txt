@@ -1,0 +1,123 @@
+# point | English | Hawrami (Luhon, spelling H). Written for this project and reviewed by a fluent Hawrami speaker.
+wanting | I want bread; I do not want water. | من نانم گەرەکا، ئاوم گەرەک نیا.
+wanting | The boy wants a book. | کوڕەکە کتێبێوش گەرەکا.
+wanting | What do you want? | چێشت گەرەکا؟
+wanting | I want to see the horse. | من گەرەکما ئەسپەکەی وینوو.
+wanting | She wants to go to the city. | ئاڎە گەرەکشا بلۆ پەی شاری.
+wanting | They want to see the room. | گەرەکشانە ژوورەکەی وینا.
+wanting | I do not want to talk. | من گەرەکم نیا قسێ کەروو.
+wanting, past | My father wanted to go to the river. | تاتەم گەرەکش بێ بلۆ پەی ڕووبارەکەی.
+wanting, past | I wanted to help you. | من گەرەکم بێ یاردیت دەو.
+must | I must go now. | مشۆم ئیسە بلو.
+must | You must see this book. | مشۆم ئی کتێبە وینی.
+must | We must work today. | ئارۆ مشۆم هەرمانە کەرمێ.
+must | You must speak to your father. | مشۆم قسێ چەنی تاتەیت کەری.
+can | I can see the river. | متاوو ڕووبارەکەی وینوو.
+cannot | I cannot see the river. | مەتاوو ڕووبارەکەی وینوو.
+can | He can do this work. | متاوۆ ئی هەرمانە کەرۆ.
+can | Can you read this letter? | متاوی ئی نامە وانیوە؟
+could not | They could not open the door. | نەتاواشا بەرەکەی کەراوە.
+could not | I could not see the road. | نەتاوام جادەکەی وینوو.
+present | I know what he wants. | من مزانوو چێشش گەرەکا.
+present, negative | I do not know what she says. | من مەزانوو ئاڎە چێش ماچۆ.
+present, negative | He does not work today. | ئاڎ ئارۆ هەرمانە مەکەرۆ.
+present, negative | We do not go there. | ئێمە مەلمێ چاگە.
+present, negative | They do not talk to us. | چەنی ئێمە قسێ مەکەرا.
+present, negative | The girl does not see the horse. | کناچەکێ ئەسپەکەی مەوینۆ.
+present, negative | You do not say anything. | تۆ هیچ مەواچی.
+present | I go to the city every day. | من گرد ڕوێ ملو پەی شاری.
+present, negative | I am not afraid of the dark room. | من جە ژوورە تاریکەکەی مەتەرسوو.
+future | I will tell you tomorrow. | سەبای پەنەت ماچوو.
+weather | It is raining today. | ئارۆ واران وارۆ.
+past, intransitive | My brother went to the city. | براکەم لوا پەی شاری.
+past, intransitive, feminine | My sister went to the city. | واڵەکێم لوێ پەی شاری.
+past, intransitive, plural | The children went to the river. | زاوڵەکێ لوێ پەی ڕووبارەکەی.
+past, intransitive, I | I came with my father. | من چەنی تاتەیم ئامانێ.
+past, intransitive, I | I did not go with them. | من چەنیشا نەلوانێ.
+past, intransitive, we | We went to the river. | ئێمە لوایمێ پەی ڕووبارەکەی.
+past, intransitive | He sat down on the chair. | ئاڎ سەرو کورسیەکەی نیشتەرە.
+past, intransitive | He got up and went to the window. | ئاڎ هۆرستۆ و لوا لاو پەنجەرەکەی.
+past, intransitive, negative | Nobody came yesterday. | هیزی کەس ناما.
+past, intransitive, negative | The horse did not come back. | ئەسپەکە نەگێڵاوە.
+past, transitive | I opened the window. | پەنجەرەکەم کەردەوە.
+past, transitive | She took the book. | ئاڎە کتێبەکەش ورگێرت.
+past, transitive | I saw your brother in the city. | من شارەنە براکەیتم دی.
+past, transitive | My father brought the bread. | تاتەم نانەکەش ئارد.
+past, transitive, negative | The woman said nothing. | ژەنەکێ هیچش نەوات.
+past, transitive, negative | You did not see the letter. | تۆ نامەکێت نەدی.
+past, transitive | They gave me a hat. | کڵاوێوشا دا پەنەم.
+past, transitive | We ate the meat. | گوشتەکەما وارد.
+past, transitive | The boy asked me. | کوڕەکە جە منش پەرسا.
+past, transitive | I said this to your father yesterday. | هیزی ئینەم بە تاتەیت وات.
+past, transitive | I heard a voice in the room. | ژوورەکەنە دەنگێوم ئەژنی.
+past, transitive | She read the letter again. | ئاڎە دیسان نامەکێش واناوە.
+past, transitive | He did his work. | هەرمانەکێ وێش کەرد.
+perfect | My brother has gone. | براکەم لوان.
+perfect, feminine | My sister has gone. | واڵەکێم لوێنە.
+perfect | I have not seen this man. | من ئی پیایمە نەدیەن.
+perfect | We have eaten the bread. | نانەکەما واردەن.
+perfect | My father has not come. | تاتەم نامان.
+past perfect | He had seen the city. | ئاڎ شارەکەش دیەبێ.
+past perfect | She had not said this. | ئاڎە ئینەش نەواتەبێ.
+past perfect | They had gone before us. | ئاڎێ وەڵێ ئێمە لوێبێنێ.
+past perfect | My brother had come from the city. | براکەم جە شارۆ ئامابێ.
+ongoing past | He was talking to the old man. | چەنی پیا پیرەکەی قسێ کەرێ.
+ongoing past | I used to go there every day. | من گرد ڕوێ لوێنێ چاگە.
+ongoing past | They were working in the city. | شارەکەنە هەرمانە کەرێنێ.
+ongoing past | My mother used to say this. | ئەدام ئینە واچێ.
+ongoing past | She was looking at the river. | ئاڎە تەماشەو ڕووبارەکەی کەرێ.
+being | The room is cold. | ژوورەکە سەردا.
+being | The river was deep. | ڕووبارەکە قووڵ بێ.
+being, plural | The children were happy. | زاوڵەکێ وەشحاڵ بێنێ.
+being, I | I am happy today. | من ئارۆ وەشحاڵەنا.
+being, negative | This is not my book. | ئینە کتێبەو من نیا.
+being, negative, I | I am not alone. | من تەنیا نیەنا.
+existing, negative | There is no bread in the house. | یانەنە نان نیا.
+existing, plural | There are three horses in front of the house. | یەرێ ئەسپێ وەردەمو یانەکەینە هەنێ.
+having, plural | I have two brothers. | من دوێ برایێم هەنێ.
+having | My father has a horse. | تاتەم ئەسپێوش هەن.
+having, negative | We have no time. | ئێمە کاتما نیا.
+place | My father's house is in the city. | یانەو تاتەیم ئینا شارەنە.
+place | The book is on the table. | کتێبەکە ئینا سەرو مێزەکێ.
+place | The horse is behind the house. | ئەسپەکە ئینا پەشتەو یانەکەی.
+owner | The window of the room is small. | پەنجەرەو ژوورەکەی گولانەن.
+adjective | I saw a small door. | بەرێوی گولانەم دی.
+adjective | The big city is far away. | شارە گەورەکە دوورا.
+comparison | This room is bigger than that room. | ئی ژوورە جە ئا ژوورەیە گەورەتەرا.
+comparison | This road is better. | ئی جادە خاستەرا.
+this and that | That man is my brother. | ئا پیا براو منا.
+this and that | I came here that night. | ئا شەوە من ئامانێ ئێگە.
+this and that | In this city everyone works. | چی شارەنە گرد کەس هەرمانە کەرۆ.
+with, to, from | I went to the city with him. | من چەنیش لوانێ پەی شاری.
+with, to, from | He took the book from me. | کتێبەکەش چەنەم ورگێرت.
+with, to, from | Tell him that I came. | پەنەش واچە کە من ئامانێ.
+command | Look at the river. | تەماشەو ڕووبارەکەی کەرە.
+command, negative | Do not look at the horse. | تەماشەو ئەسپەکەی مەکەرە.
+command, negative | Do not say this to anyone. | ئینە بە کەسی مەواچە.
+let | Let us see the room. | با ژوورەکەی وینمێ.
+let | Let him work. | با هەرمانە کەرۆ.
+if | If you come, I will go with you. | ئەگەر بەی، چەنیت ملو.
+if, negative | If he does not come, we will go. | ئەگەر ئاڎ نەیۆ، ئێمە ملمێ.
+when | When I came, he was not there. | کاتێ من ئامانێ، ئاڎ چاگە نەبێ.
+that | I know that you are telling the truth. | مزانوو کە ڕاس ماچی.
+that | He says that he cannot read the letter. | ماچۆ کە مەتاوۆ نامەکێ وانۆوە.
+in order to | He went to the city to see his brother. | لوا پەی شاری پەی ئانەی براکەیش وینۆ.
+because | I did not go because my mother was ill. | نەلوانێ چونکە ئەدام نەوەشە بێ.
+who | The man who came yesterday is my brother. | ئا پیا کە هیزی ئاما براو منا.
+who | I do not know who said this. | مەزانوو کێ ئینەش وات.
+and | He opened the door and went. | بەرەکەش کەردەوە و لوا.
+but | I called him, but he did not come. | چڕیم، وەلێ ناما.
+passive | The door was opened. | بەرەکە کریاوە.
+passive, negative | This was not said. | ئینە نەواچیا.
+passive | This work is done by hand. | ئی هەرمانە بە دەسی کریۆ.
+self | I saw it myself. | من وێم دیم.
+self | He does everything himself. | گرد چێوێ وێش کەرۆ.
+self | She was talking to herself. | ئاڎە چەنی وێش قسێ کەرێ.
+question | Where is your brother? | براکەت ئینا چکۆ؟
+question | Why did you not come? | چی نامای؟
+question | How do you know? | چنی مزانی؟
+question | When will you go? | کەی ملی؟
+question | Who is in the room? | کێ ئینا ژوورەکەنە؟
+question | Did you see the girl? | کناچەکێت دی؟
+question | How many horses do you have? | چن ئەسپێت هەنێ؟
+question | Is your father at home? | تاتەت ئینا یانەنە؟

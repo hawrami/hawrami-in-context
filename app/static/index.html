@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hawrami In-Context</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Hawrami In-Context</h1>
+  <p id="tagline">Translate an endangered language, or ask about 3.6 million tokens of material on it. Every answer cites entries you can open.</p>
+</header>
+
+<main>
+  <form id="ask" autocomplete="off">
+    <div class="row">
+      <fieldset class="seg" id="dir">
+        <legend>Task</legend>
+        <label><input type="radio" name="direction" value="en-hac" checked><span>English to Hawrami</span></label>
+        <label><input type="radio" name="direction" value="hac-en"><span>Hawrami to English</span></label>
+        <label><input type="radio" name="direction" value="ask"><span>Question about the corpus</span></label>
+      </fieldset>
+      <fieldset class="seg" id="mode">
+        <legend>What the model reads</legend>
+        <label><input type="radio" name="mode" value="full" checked><span>Whole corpus</span></label>
+        <label><input type="radio" name="mode" value="rag"><span>Retrieved passages</span></label>
+        <label><input type="radio" name="mode" value="both"><span>Both, side by side</span></label>
+      </fieldset>
+      <label class="pick" id="variety">Variety
+        <select name="variety"><option>Lhon</option><option>Jawaru</option><option>Takht</option></select>
+      </label>
+    </div>
+    <label class="text"><span>Text</span>
+      <textarea name="text" rows="2" maxlength="600" dir="auto" required>The children did not see their mother in the garden.</textarea>
+    </label>
+    <div class="row end">
+      <button type="submit" class="go">Send to Savant</button>
+      <label class="pick" id="recwrap" hidden>Recorded runs
+        <select id="recorded"><option value="">Choose one</option></select>
+      </label>
+    </div>
+  </form>
+
+  <section id="results" aria-live="polite"></section>
+
+  <section id="corpus">
+    <h2>The corpus</h2>
+    <p id="size"></p>
+    <div id="legend"></div>
+  </section>
+</main>
+
+<aside id="drawer" hidden aria-label="Corpus entry">
+  <button type="button" id="close">Close</button>
+  <div id="entry"></div>
+</aside>
+<script src="/static/app.js"></script>
+</body>
+</html>

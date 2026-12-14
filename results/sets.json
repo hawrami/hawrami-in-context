@@ -1,0 +1,662 @@
+{
+ "FULL": {
+  "spell-d": {
+   "true": 22,
+   "given": 10,
+   "correct": 5,
+   "wrong": 5,
+   "recall": 0.22727272727272727,
+   "precision": 0.5,
+   "f1": 0.3125,
+   "cited": 1.0
+  },
+  "say-jawaru": {
+   "true": 14,
+   "given": 15,
+   "correct": 6,
+   "wrong": 9,
+   "recall": 0.42857142857142855,
+   "precision": 0.4,
+   "f1": 0.4137931034482759,
+   "cited": 0.8333333333333334
+  },
+  "pronoun-lhon": {
+   "true": 18,
+   "given": 6,
+   "correct": 5,
+   "wrong": 1,
+   "recall": 0.2777777777777778,
+   "precision": 0.8333333333333334,
+   "f1": 0.4166666666666667,
+   "cited": 1.0
+  },
+  "know-igt": {
+   "true": 18,
+   "given": 16,
+   "correct": 16,
+   "wrong": 0,
+   "recall": 0.8888888888888888,
+   "precision": 1.0,
+   "f1": 0.9411764705882353,
+   "cited": 1.0
+  },
+  "rare-d": {
+   "true": 17,
+   "given": 7,
+   "correct": 5,
+   "wrong": 1,
+   "recall": 0.29411764705882354,
+   "precision": 0.8333333333333334,
+   "f1": 0.4347826086956522,
+   "cited": 1.0
+  },
+  "two-genders": {
+   "true": 16,
+   "given": 13,
+   "correct": 12,
+   "wrong": 1,
+   "recall": 0.75,
+   "precision": 0.9230769230769231,
+   "f1": 0.8275862068965517,
+   "cited": 1.0
+  },
+  "but-takht": {
+   "true": 11,
+   "given": 2,
+   "correct": 2,
+   "wrong": 0,
+   "recall": 0.18181818181818182,
+   "precision": 1.0,
+   "f1": 0.3076923076923077,
+   "cited": 1.0
+  },
+  "not-in-verb-list": {
+   "true": 14,
+   "given": 19,
+   "correct": 14,
+   "wrong": 3,
+   "recall": 1.0,
+   "precision": 0.8235294117647058,
+   "f1": 0.9032258064516129,
+   "cited": 0.6428571428571429
+  },
+  "never-in-stories": {
+   "true": 20,
+   "given": 30,
+   "correct": 18,
+   "wrong": 7,
+   "recall": 0.9,
+   "precision": 0.72,
+   "f1": 0.7999999999999999,
+   "cited": 1.0
+  },
+  "stories-king": {
+   "true": 23,
+   "given": 20,
+   "correct": 20,
+   "wrong": 0,
+   "recall": 0.8695652173913043,
+   "precision": 1.0,
+   "f1": 0.9302325581395349,
+   "cited": 1.0
+  },
+  "stories-money": {
+   "true": 14,
+   "given": 12,
+   "correct": 11,
+   "wrong": 1,
+   "recall": 0.7857142857142857,
+   "precision": 0.9166666666666666,
+   "f1": 0.8461538461538461,
+   "cited": 0.0
+  },
+  "stories-no-god": {
+   "true": 6,
+   "given": 3,
+   "correct": 3,
+   "wrong": 0,
+   "recall": 0.5,
+   "precision": 1.0,
+   "f1": 0.6666666666666666,
+   "cited": 1.0
+  },
+  "alternation": {
+   "true": 17,
+   "given": 18,
+   "correct": 17,
+   "wrong": 1,
+   "recall": 1.0,
+   "precision": 0.9444444444444444,
+   "f1": 0.9714285714285714,
+   "cited": 1.0
+  }
+ },
+ "R128F": {
+  "spell-d": {
+   "true": 22,
+   "given": 8,
+   "correct": 8,
+   "wrong": 0,
+   "recall": 0.36363636363636365,
+   "precision": 1.0,
+   "f1": 0.5333333333333333,
+   "cited": 1.0
+  },
+  "say-jawaru": {
+   "true": 14,
+   "given": 14,
+   "correct": 14,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "pronoun-lhon": {
+   "true": 18,
+   "given": 10,
+   "correct": 10,
+   "wrong": 0,
+   "recall": 0.5555555555555556,
+   "precision": 1.0,
+   "f1": 0.7142857142857143,
+   "cited": 1.0
+  },
+  "know-igt": {
+   "true": 18,
+   "given": 17,
+   "correct": 17,
+   "wrong": 0,
+   "recall": 0.9444444444444444,
+   "precision": 1.0,
+   "f1": 0.9714285714285714,
+   "cited": 1.0
+  },
+  "rare-d": {
+   "true": 17,
+   "given": 10,
+   "correct": 9,
+   "wrong": 0,
+   "recall": 0.5294117647058824,
+   "precision": 1.0,
+   "f1": 0.6923076923076924,
+   "cited": 1.0
+  },
+  "two-genders": {
+   "true": 16,
+   "given": 14,
+   "correct": 13,
+   "wrong": 1,
+   "recall": 0.8125,
+   "precision": 0.9285714285714286,
+   "f1": 0.8666666666666666,
+   "cited": 1.0
+  },
+  "but-takht": {
+   "true": 11,
+   "given": 10,
+   "correct": 10,
+   "wrong": 0,
+   "recall": 0.9090909090909091,
+   "precision": 1.0,
+   "f1": 0.9523809523809523,
+   "cited": 1.0
+  },
+  "not-in-verb-list": {
+   "true": 14,
+   "given": 14,
+   "correct": 11,
+   "wrong": 1,
+   "recall": 0.7857142857142857,
+   "precision": 0.9166666666666666,
+   "f1": 0.8461538461538461,
+   "cited": 1.0
+  },
+  "never-in-stories": {
+   "true": 20,
+   "given": 22,
+   "correct": 12,
+   "wrong": 6,
+   "recall": 0.6,
+   "precision": 0.6666666666666666,
+   "f1": 0.631578947368421,
+   "cited": 1.0
+  },
+  "stories-king": {
+   "true": 23,
+   "given": 23,
+   "correct": 23,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "stories-money": {
+   "true": 14,
+   "given": 14,
+   "correct": 14,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "stories-no-god": {
+   "true": 6,
+   "given": 6,
+   "correct": 6,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "alternation": {
+   "true": 17,
+   "given": 17,
+   "correct": 17,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  }
+ },
+ "R500F": {
+  "spell-d": {
+   "true": 22,
+   "given": 7,
+   "correct": 7,
+   "wrong": 0,
+   "recall": 0.3181818181818182,
+   "precision": 1.0,
+   "f1": 0.4827586206896552,
+   "cited": 1.0
+  },
+  "say-jawaru": {
+   "true": 14,
+   "given": 11,
+   "correct": 11,
+   "wrong": 0,
+   "recall": 0.7857142857142857,
+   "precision": 1.0,
+   "f1": 0.88,
+   "cited": 1.0
+  },
+  "pronoun-lhon": {
+   "true": 18,
+   "given": 18,
+   "correct": 18,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "know-igt": {
+   "true": 18,
+   "given": 17,
+   "correct": 17,
+   "wrong": 0,
+   "recall": 0.9444444444444444,
+   "precision": 1.0,
+   "f1": 0.9714285714285714,
+   "cited": 1.0
+  },
+  "rare-d": {
+   "true": 17,
+   "given": 23,
+   "correct": 17,
+   "wrong": 5,
+   "recall": 1.0,
+   "precision": 0.7727272727272727,
+   "f1": 0.8717948717948718,
+   "cited": 1.0
+  },
+  "two-genders": {
+   "true": 16,
+   "given": 13,
+   "correct": 13,
+   "wrong": 0,
+   "recall": 0.8125,
+   "precision": 1.0,
+   "f1": 0.896551724137931,
+   "cited": 1.0
+  },
+  "but-takht": {
+   "true": 11,
+   "given": 7,
+   "correct": 7,
+   "wrong": 0,
+   "recall": 0.6363636363636364,
+   "precision": 1.0,
+   "f1": 0.7777777777777778,
+   "cited": 1.0
+  },
+  "not-in-verb-list": {
+   "true": 14,
+   "given": 16,
+   "correct": 11,
+   "wrong": 3,
+   "recall": 0.7857142857142857,
+   "precision": 0.7857142857142857,
+   "f1": 0.7857142857142857,
+   "cited": 1.0
+  },
+  "never-in-stories": {
+   "true": 20,
+   "given": 24,
+   "correct": 16,
+   "wrong": 4,
+   "recall": 0.8,
+   "precision": 0.8,
+   "f1": 0.8000000000000002,
+   "cited": 1.0
+  },
+  "stories-king": {
+   "true": 23,
+   "given": 18,
+   "correct": 18,
+   "wrong": 0,
+   "recall": 0.782608695652174,
+   "precision": 1.0,
+   "f1": 0.878048780487805,
+   "cited": 1.0
+  },
+  "stories-money": {
+   "true": 14,
+   "given": 10,
+   "correct": 10,
+   "wrong": 0,
+   "recall": 0.7142857142857143,
+   "precision": 1.0,
+   "f1": 0.8333333333333333,
+   "cited": 1.0
+  },
+  "stories-no-god": {
+   "true": 6,
+   "given": 7,
+   "correct": 6,
+   "wrong": 1,
+   "recall": 1.0,
+   "precision": 0.8571428571428571,
+   "f1": 0.923076923076923,
+   "cited": 1.0
+  },
+  "alternation": {
+   "true": 17,
+   "given": 17,
+   "correct": 17,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  }
+ },
+ "R128": {
+  "spell-d": {
+   "true": 22,
+   "given": 1,
+   "correct": 1,
+   "wrong": 0,
+   "recall": 0.045454545454545456,
+   "precision": 1.0,
+   "f1": 0.08695652173913045,
+   "cited": 1.0
+  },
+  "say-jawaru": {
+   "true": 14,
+   "given": 0,
+   "correct": 0,
+   "wrong": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "cited": 0.0
+  },
+  "pronoun-lhon": {
+   "true": 18,
+   "given": 5,
+   "correct": 5,
+   "wrong": 0,
+   "recall": 0.2777777777777778,
+   "precision": 1.0,
+   "f1": 0.4347826086956522,
+   "cited": 1.0
+  },
+  "know-igt": {
+   "true": 18,
+   "given": 3,
+   "correct": 3,
+   "wrong": 0,
+   "recall": 0.16666666666666666,
+   "precision": 1.0,
+   "f1": 0.2857142857142857,
+   "cited": 1.0
+  },
+  "rare-d": {
+   "true": 17,
+   "given": 0,
+   "correct": 0,
+   "wrong": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "cited": 0.0
+  },
+  "two-genders": {
+   "true": 16,
+   "given": 0,
+   "correct": 0,
+   "wrong": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "cited": 0.0
+  },
+  "but-takht": {
+   "true": 11,
+   "given": 8,
+   "correct": 8,
+   "wrong": 0,
+   "recall": 0.7272727272727273,
+   "precision": 1.0,
+   "f1": 0.8421052631578948,
+   "cited": 1.0
+  },
+  "not-in-verb-list": {
+   "true": 14,
+   "given": 47,
+   "correct": 4,
+   "wrong": 38,
+   "recall": 0.2857142857142857,
+   "precision": 0.09523809523809523,
+   "f1": 0.14285714285714285,
+   "cited": 1.0
+  },
+  "never-in-stories": {
+   "true": 20,
+   "given": 1,
+   "correct": 1,
+   "wrong": 0,
+   "recall": 0.05,
+   "precision": 1.0,
+   "f1": 0.09523809523809523,
+   "cited": 1.0
+  },
+  "stories-king": {
+   "true": 23,
+   "given": 14,
+   "correct": 14,
+   "wrong": 0,
+   "recall": 0.6086956521739131,
+   "precision": 1.0,
+   "f1": 0.7567567567567568,
+   "cited": 1.0
+  },
+  "stories-money": {
+   "true": 14,
+   "given": 10,
+   "correct": 10,
+   "wrong": 0,
+   "recall": 0.7142857142857143,
+   "precision": 1.0,
+   "f1": 0.8333333333333333,
+   "cited": 1.0
+  },
+  "stories-no-god": {
+   "true": 6,
+   "given": 9,
+   "correct": 1,
+   "wrong": 8,
+   "recall": 0.16666666666666666,
+   "precision": 0.1111111111111111,
+   "f1": 0.13333333333333333,
+   "cited": 1.0
+  },
+  "alternation": {
+   "true": 17,
+   "given": 0,
+   "correct": 0,
+   "wrong": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "cited": 0.0
+  }
+ },
+ "R500": {
+  "spell-d": {
+   "true": 22,
+   "given": 2,
+   "correct": 2,
+   "wrong": 0,
+   "recall": 0.09090909090909091,
+   "precision": 1.0,
+   "f1": 0.16666666666666669,
+   "cited": 1.0
+  },
+  "say-jawaru": {
+   "true": 14,
+   "given": 8,
+   "correct": 8,
+   "wrong": 0,
+   "recall": 0.5714285714285714,
+   "precision": 1.0,
+   "f1": 0.7272727272727273,
+   "cited": 1.0
+  },
+  "pronoun-lhon": {
+   "true": 18,
+   "given": 5,
+   "correct": 5,
+   "wrong": 0,
+   "recall": 0.2777777777777778,
+   "precision": 1.0,
+   "f1": 0.4347826086956522,
+   "cited": 1.0
+  },
+  "know-igt": {
+   "true": 18,
+   "given": 14,
+   "correct": 14,
+   "wrong": 0,
+   "recall": 0.7777777777777778,
+   "precision": 1.0,
+   "f1": 0.8750000000000001,
+   "cited": 1.0
+  },
+  "rare-d": {
+   "true": 17,
+   "given": 0,
+   "correct": 0,
+   "wrong": 0,
+   "recall": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "cited": 0.0
+  },
+  "two-genders": {
+   "true": 16,
+   "given": 9,
+   "correct": 8,
+   "wrong": 1,
+   "recall": 0.5,
+   "precision": 0.8888888888888888,
+   "f1": 0.64,
+   "cited": 1.0
+  },
+  "but-takht": {
+   "true": 11,
+   "given": 10,
+   "correct": 10,
+   "wrong": 0,
+   "recall": 0.9090909090909091,
+   "precision": 1.0,
+   "f1": 0.9523809523809523,
+   "cited": 1.0
+  },
+  "not-in-verb-list": {
+   "true": 14,
+   "given": 18,
+   "correct": 13,
+   "wrong": 1,
+   "recall": 0.9285714285714286,
+   "precision": 0.9285714285714286,
+   "f1": 0.9285714285714286,
+   "cited": 1.0
+  },
+  "never-in-stories": {
+   "true": 20,
+   "given": 11,
+   "correct": 7,
+   "wrong": 2,
+   "recall": 0.35,
+   "precision": 0.7777777777777778,
+   "f1": 0.48275862068965514,
+   "cited": 1.0
+  },
+  "stories-king": {
+   "true": 23,
+   "given": 22,
+   "correct": 22,
+   "wrong": 0,
+   "recall": 0.9565217391304348,
+   "precision": 1.0,
+   "f1": 0.9777777777777777,
+   "cited": 1.0
+  },
+  "stories-money": {
+   "true": 14,
+   "given": 14,
+   "correct": 14,
+   "wrong": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "cited": 1.0
+  },
+  "stories-no-god": {
+   "true": 6,
+   "given": 15,
+   "correct": 6,
+   "wrong": 9,
+   "recall": 1.0,
+   "precision": 0.4,
+   "f1": 0.5714285714285715,
+   "cited": 1.0
+  },
+  "alternation": {
+   "true": 17,
+   "given": 3,
+   "correct": 3,
+   "wrong": 0,
+   "recall": 0.17647058823529413,
+   "precision": 1.0,
+   "f1": 0.3,
+   "cited": 1.0
+  }
+ }
+}

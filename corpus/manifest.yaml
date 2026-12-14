@@ -1,0 +1,125 @@
+# Every block that can enter the context, in packing order (most instructive last, next to the question).
+# file:     JSONL, in corpus/open if publish is yes, otherwise in $HIC_PRIVATE_DIR/blocks
+# publish:  yes = the text is in this repo; no = it is not (see fetch)
+# fetch:    script that downloads the block; without it the block is simply missing from the context
+# pack:     ask = rights unclear; left out unless HIC_PACK=all. Every published number uses the default, open pack.
+blocks:
+  - key: NEWS
+    file: NEWS.jsonl
+    title: Hawrami news prose (no translation)
+    kind: mono
+    source: "Zaza-Gorani corpus, github.com/sinaahmadi/ZazaGoraniCorpus"
+    licence: "CC BY-SA 4.0 on the collection; articles belong to their publishers"
+    publish: no
+    pack: ask
+  - key: MONO
+    file: MONO.jsonl
+    title: Continuous Hawrami prose by a writer from Tawella (spelling V1, no translation)
+    kind: mono
+    source: "Ako Marani, Hawrami Kurdish TTS dataset, transcripts; Mozilla Data Collective, steward University of Melbourne, mozilladatacollective.com/datasets/cml0wtouz026wno075aq7v201"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: NT
+    file: NT.jsonl
+    title: New Testament passages
+    note: >-
+      Hawrami was translated from a Persian version, so wording can differ from the English, and a sentence may sit
+      one verse off inside a passage.
+    kind: parallel
+    source: "Hawrami New Testament, content.bibletranslationtools.org (CC BY-SA 4.0); English: Berean Standard Bible (public domain)"
+    licence: "CC BY-SA 4.0 (licence file in every book repository); English public domain"
+    publish: yes
+  - key: CKB
+    file: CKB.jsonl
+    title: Hawrami-Sorani sentence pairs
+    kind: parallel
+    source: "Ahmadi, Hameed and Sennrich, IWSLT 2025, github.com/DOLMA-NLP/bitext-mining, HAC-CKB"
+    licence: "CC BY 4.0, and the data may not be used to reconstruct a literary work"
+    publish: no
+    fetch: scripts/fetch_books.py
+  - key: NAR
+    file: NAR.jsonl
+    title: Spoken narratives from Hawraman Takht with English
+    note: Latin transcription of natural speech, sentence by sentence in story order.
+    kind: parallel
+    source: "M. Mohammadirad, A dataset of object agreement in Hewramî, doi:10.5281/zenodo.17372963"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: IGT
+    file: IGT.jsonl
+    title: Interlinear glossed narrative sentences (Takht)
+    note: Each word is form<gloss>.
+    kind: parallel
+    source: "Open Text Collections hawr1243a (M. Mohammadirad)"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: HEW
+    file: HEW.jsonl
+    title: Grammar of Hewrami (Takht dialect)
+    note: >-
+      Full reference grammar in Latin script. Glossed examples read: sentence / morphemes / gloss / 'translation'.
+    kind: grammar
+    source: "M. Mohammadirad, A grammar of Hewrami, Language Science Press, LaTeX sources github.com/langsci/517"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: VRB
+    file: VRB.jsonl
+    title: Verb list (Takht)
+    note: infinitive | meaning | past stem | present stem | 3sg present
+    kind: lexicon
+    source: "M. Mohammadirad, A grammar of Hewrami, verb list"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: HLX
+    file: HLX.jsonl
+    title: Hewrami-English and English-Hewrami glossaries (Takht)
+    note: Latin script, IPA, part of speech and attested inflected forms.
+    kind: lexicon
+    source: "M. Mohammadirad, A grammar of Hewrami, glossary appendix"
+    licence: "CC BY 4.0"
+    publish: yes
+  - key: BIT
+    file: BIT.jsonl
+    title: Sentence pairs aligned from published literary translations
+    note: Spelling in these rows follows the individual books, not one of the labels above. Order is random.
+    kind: parallel
+    source: "Ahmadi, Hameed and Sennrich, IWSLT 2025, github.com/DOLMA-NLP/bitext-mining, HAC-EN"
+    licence: "CC BY 4.0, and the data may not be used to reconstruct a literary work"
+    publish: no
+    fetch: scripts/fetch_books.py
+  - key: PAR
+    file: PAR.jsonl
+    title: Human-translated sentence pairs with variety, locality and spelling label
+    note: >-
+      (variety/locality/label). Label H = spelling convention "Hawrami", V1 = "Hawrami_var_1".
+      FA is the Persian sentence the translator also saw; the Hawrami sometimes follows the Persian rather than the English.
+    kind: parallel
+    source: "PARME, github.com/DOLMA-NLP/PARME, Hawrami training split"
+    licence: "MIT"
+    publish: yes
+  - key: NEW
+    file: NEW.jsonl
+    title: Short everyday sentences, one grammar point each (Luhon, label H)
+    note: Written for this project. The grammar point is in brackets.
+    kind: parallel
+    source: "this repository (corpus/new_sentences.txt), written for this project and reviewed by a fluent Hawrami speaker"
+    licence: "MIT"
+    publish: yes
+  - key: LHN
+    file: LHN.jsonl
+    title: How Luhon (Lhon) differs, with examples from PARME
+    note: Short sections on the Luhon dialect. Every example is quoted from the PAR row named beside it.
+    kind: grammar
+    source: "this repository (corpus/luhon.md); examples from PARME; reference: D. N. MacKenzie 1966, The Dialect of Awroman"
+    licence: "MIT"
+    publish: yes
+  - key: LRN
+    file: LRN.jsonl
+    title: Working notes on translating Hawrami
+    note: >-
+      Distilled from earlier work on this language by a project whose owner understands spoken Hawrami fluently.
+      Notes marked [listener] are their own judgements from listening tests; [measured] are corpus counts.
+    kind: guide
+    source: "this repository (corpus/learnings.md)"
+    licence: "MIT"
+    publish: yes

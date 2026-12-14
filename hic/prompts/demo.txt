@@ -1,0 +1,8 @@
+Translate this one {src} text into {tgt} and show your evidence.
+{extra}
+Return a single JSON object and nothing else:
+{{"translation": "...", "latin": "<the whole Hawrami side in the Latin spelling of the HEW entries, vowels included>", "gloss": [{{"w": "<Hawrami word as written>", "m": "<short English gloss, with grammar where it matters>", "cite": "<entry id>"}}], "evidence": [{{"id": "<entry id>", "why": "<at most 14 words: what this entry settled>"}}], "unsure": "<one sentence naming anything unattested or doubtful, or empty>"}}
+Gloss the Hawrami side word by word, in order. Give 2 to 6 evidence entries. Every id must be copied exactly from the corpus.
+
+label: {label}
+text: {text}

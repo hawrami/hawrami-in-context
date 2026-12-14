@@ -1,0 +1,62 @@
+{
+ "R128": {
+  "spell-d": 0.045,
+  "say-jawaru": 0.0,
+  "pronoun-lhon": 0.278,
+  "know-igt": 0.167,
+  "rare-d": 0.0,
+  "two-genders": 0.0,
+  "but-takht": 0.727,
+  "not-in-verb-list": 0.286,
+  "never-in-stories": 0.05,
+  "stories-king": 0.609,
+  "stories-money": 0.714,
+  "stories-no-god": 0.0,
+  "alternation": 0.0
+ },
+ "R500": {
+  "spell-d": 0.091,
+  "say-jawaru": 0.571,
+  "pronoun-lhon": 0.5,
+  "know-igt": 0.778,
+  "rare-d": 0.0,
+  "two-genders": 0.5,
+  "but-takht": 1.0,
+  "not-in-verb-list": 1.0,
+  "never-in-stories": 0.35,
+  "stories-king": 1.0,
+  "stories-money": 1.0,
+  "stories-no-god": 0.0,
+  "alternation": 0.176
+ },
+ "R128F": {
+  "spell-d": 0.364,
+  "say-jawaru": 1.0,
+  "pronoun-lhon": 1.0,
+  "know-igt": 1.0,
+  "rare-d": 1.0,
+  "two-genders": 0.875,
+  "but-takht": 1.0,
+  "not-in-verb-list": 1.0,
+  "never-in-stories": 0.6,
+  "stories-king": 1.0,
+  "stories-money": 1.0,
+  "stories-no-god": 0.0,
+  "alternation": 1.0
+ },
+ "R500F": {
+  "spell-d": 1.0,
+  "say-jawaru": 1.0,
+  "pronoun-lhon": 1.0,
+  "know-igt": 1.0,
+  "rare-d": 1.0,
+  "two-genders": 1.0,
+  "but-takht": 1.0,
+  "not-in-verb-list": 1.0,
+  "never-in-stories": 0.8,
+  "stories-king": 1.0,
+  "stories-money": 1.0,
+  "stories-no-god": 1.0,
+  "alternation": 1.0
+ }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Hawrami sentences</title>
+<style>
+:root{--g:#e9eeec;--s:#f8faf9;--i:#17231f;--m:#52635c;--r:#c3cec9;--c:#9c1c3c}
+@media(prefers-color-scheme:dark){:root{--g:#101a17;--s:#182420;--i:#e6eeea;--m:#9db0a8;--r:#31423b;--c:#f08aa2}}
+*{box-sizing:border-box}body{margin:0;background:var(--g);color:var(--i);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 90px}h1{font-size:26px;margin:0 0 6px}p{margin:0 0 10px}.m{color:var(--m)}
+article{background:var(--s);border:1px solid var(--r);border-radius:6px;padding:16px 18px;margin:12px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start}
+.en{font-size:19px;margin:0}.lat{font-size:17px;margin:0}.hac{font-size:18px;margin:0}.sm{font-size:13.5px;color:var(--m)}
+button{font:inherit;color:inherit;background:var(--g);border:1px solid var(--r);border-radius:5px;padding:7px 13px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #2f6583;outline-offset:2px}button[aria-pressed=true]{background:var(--c);color:var(--s);border-color:var(--c)}
+.v{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}input{font:inherit;color:inherit;background:var(--g);border:1px solid var(--r);border-radius:5px;padding:7px 10px;flex:1 1 220px;min-width:0}
+footer{position:fixed;inset:auto 0 0;background:var(--s);border-top:1px solid var(--r);padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center}
+@media(max-width:560px){article{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><main>
+<h1>New Hawrami sentences</h1>
+<p>Play each clip and compare it with the English. Choose <b>Right</b>, <b>Small fix</b> or <b>Wrong</b>, and type how you would say it, in any spelling.</p>
+<p class="m">The voice is synthetic and can mispronounce a word. If only the sound is off, choose Right. The reading line is made by rule: aa is long, a is short.</p>
+<div id="list"></div></main>
+<footer><span id="left"></span><button id="save">Download results (CSV)</button></footer>
+<script>
+const items=/*ITEMS*/[],K="hic-new-sentences";const s=JSON.parse(localStorage.getItem(K)||"{}");let player;
+const el=(t,p={},...k)=>{const n=Object.assign(document.createElement(t),p);n.append(...k);return n},keep=()=>{localStorage.setItem(K,JSON.stringify(s));count()};
+const count=()=>{const n=items.filter(i=>!s[i.id]?.v).length;document.querySelector("#left").textContent=n?`${n} of ${items.length} left`:"All done"};
+for(const x of items){const st=s[x.id]??={v:"",c:""};
+ const play=el("button",{textContent:"Play"});play.setAttribute("aria-label","Play "+x.id);play.onclick=()=>{player?.pause();player=new Audio(x.audio);player.play().catch(()=>{play.textContent="No audio"})};
+ const bs=["Right","Small fix","Wrong"].map(v=>{const b=el("button",{textContent:v});b.setAttribute("aria-pressed",st.v===v);b.onclick=()=>{st.v=v;bs.forEach(q=>q.setAttribute("aria-pressed",q===b));keep()};return b});
+ const c=el("input",{value:st.c,placeholder:"How you would say it"});c.setAttribute("aria-label","Correction for "+x.id);c.oninput=()=>{st.c=c.value;keep()};
+ document.querySelector("#list").append(el("article",{},play,el("div",{},el("p",{className:"en",textContent:x.en}),el("p",{className:"lat",textContent:x.lat}),
+  el("p",{className:"hac",dir:"rtl",lang:"hac",textContent:x.hac,style:"text-align:left"}),el("p",{className:"sm",textContent:`${x.id}. ${x.point}`}),el("div",{className:"v"},...bs,c))))}
+count();
+document.querySelector("#save").onclick=()=>{const q=v=>`"${String(v).replaceAll('"','""')}"`;
+ const t="﻿id,english,hawrami,pronunciation,grammar_point,audio,verdict,correction\r\n"+items.map(x=>[x.id,x.en,x.hac,x.lat,x.point,x.audio,s[x.id].v,s[x.id].c].map(q).join(",")).join("\r\n")+"\r\n";
+ el("a",{href:URL.createObjectURL(new Blob([t],{type:"text/csv"})),download:"new_sentences_reviewed.csv"}).click()};
+</script></body></html>

@@ -1,0 +1,23 @@
+# secrets
+.env
+*.key
+# everything that contains, or is derived verbatim from, material we may not redistribute
+private/
+corpus/build/
+corpus/full/
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+*.egg-info/
+.DS_Store
+
+# planning notes
+GAME_PLAN.md
+STATUS.md
+LAUNCH.md
+
+# listening material: the voice is for private review only
+review/

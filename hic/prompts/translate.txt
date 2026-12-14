@@ -1,0 +1,7 @@
+Translate each of the {n} {src} sentences below into {tgt}. They are unrelated single sentences, most from literary prose.
+{extra}
+Return one JSON object per line, in the same order, and nothing else:
+{{"id": "<id>", "translation": "<translation>", "cites": ["<entry id>", ...]}}
+Give 1 to 5 cites per sentence. Write plain JSON lines without code fences.
+
+{items}

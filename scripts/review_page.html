@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind listening sheet</title>
+<style>
+:root{--g:#e9eeec;--s:#f8faf9;--i:#17231f;--m:#52635c;--r:#c3cec9;--c:#9c1c3c}
+@media(prefers-color-scheme:dark){:root{--g:#101a17;--s:#182420;--i:#e6eeea;--m:#9db0a8;--r:#31423b;--c:#f08aa2}}
+*{box-sizing:border-box}body{margin:0;background:var(--g);color:var(--i);font:17px/1.5 system-ui,sans-serif}
+main{max-width:820px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;margin:0 0 6px}p{margin:0 0 12px}
+.m{color:var(--m)}article{background:var(--s);border:1px solid var(--r);border-radius:6px;padding:20px;margin:18px 0}
+.en{font-size:22px;margin:4px 0 14px}.o{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--r)}
+.o b{font-size:20px}button{font:inherit;color:inherit;background:var(--g);border:1px solid var(--r);border-radius:5px;padding:8px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid #2f6583;outline-offset:2px}.n{display:flex;gap:4px}.n button{padding:8px 13px}
+button[aria-pressed=true]{background:var(--c);color:var(--s);border-color:var(--c)}nav{display:flex;gap:10px;justify-content:space-between;align-items:center}
+@media(max-width:600px){.o{grid-template-columns:28px minmax(0,1fr)}.n{grid-column:1/-1}}
+</style></head><body><main>
+<h1>Blind listening sheet</h1>
+<p class="m">Three translators, shuffled on every sentence. Score meaning only: 4 exactly right, 3 close, 2 partly right, 1 mostly wrong, 0 unrelated. Two can get the same score. Ignore the voice's accent. Scores save in this browser as you go.</p>
+<nav><button id="prev">Previous</button><span id="pos"></span><button id="next">Next</button></nav>
+<article id="card"></article>
+<p><button id="save">Download scores (CSV)</button> <span class="m" id="left"></span></p>
+</main><script>
+const items=/*ITEMS*/[];const K="hic-review-1";let s=JSON.parse(localStorage.getItem(K)||"{}"),at=s._at||0,player;
+const $=q=>document.querySelector(q),el=(t,p={},...k)=>{const n=Object.assign(document.createElement(t),p);n.append(...k);return n};
+function play(id,b){player?.pause();player=new Audio(`audio/${id}.wav`);player.play().catch(()=>{b.textContent="Audio missing"})}
+function btn(id,l){const b=el("button",{textContent:l});b.onclick=()=>play(id,b);return b}
+function draw(){const x=items[at];$("#pos").textContent=`${at+1} of ${items.length}`;
+ const head=x.dir==="en-hac"?[el("p",{className:"m",textContent:"English sentence. Does each Hawrami clip say this?"}),el("p",{className:"en",textContent:x.en})]
+  :[el("p",{className:"m",textContent:"Listen to the Hawrami. Does each English sentence say the same?"}),el("p",{},btn(x.audio,"Play Hawrami"))];
+ $("#card").replaceChildren(...head,...x.options.map(o=>{const n=el("div",{className:"n"},...[0,1,2,3,4].map(v=>{const b=el("button",{textContent:v});
+  b.setAttribute("aria-pressed",s[x.id+o.k]===v);b.setAttribute("aria-label",`${o.k}: ${v}`);b.onclick=()=>{s[x.id+o.k]=v;keep();draw()};return b}));
+  return el("div",{className:"o"},el("b",{textContent:o.k}),o.audio?el("div",{},btn(o.audio,"Play "+o.k)):el("span",{textContent:o.text}),n)}));
+ const left=items.reduce((a,i)=>a+i.options.filter(o=>s[i.id+o.k]===undefined).length,0);$("#left").textContent=left?`${left} scores left`:"All scored";
+ $("#prev").disabled=!at;$("#next").disabled=at===items.length-1}
+function keep(){s._at=at;localStorage.setItem(K,JSON.stringify(s))}
+$("#prev").onclick=()=>{at--;keep();draw()};$("#next").onclick=()=>{at++;keep();draw()};
+$("#save").onclick=()=>{const c="id,option,score\n"+items.flatMap(i=>i.options.map(o=>`${i.id},${o.k},${s[i.id+o.k]??""}`)).join("\n")+"\n";
+ const a=el("a",{href:URL.createObjectURL(new Blob([c],{type:"text/csv"})),download:"hawrami_listening_scores.csv"});a.click()};
+draw();
+</script></body></html>

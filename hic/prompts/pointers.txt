@@ -1,0 +1,7 @@
+A search over the corpus found these entries closest to the sentences below. They are copies of entries you have already seen, under the same IDs. Start from them, then use the rest of the corpus for anything they do not settle.
+
+<closest>
+{near}
+</closest>
+
+{ask}

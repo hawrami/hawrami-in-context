@@ -1,0 +1,2 @@
+The variety, locality and spelling label of each sentence are given with it (variety/locality/label, as in the PAR entries). Each Hawrami sentence is a human translation of a sentence from English prose, so the English should read like a natural sentence from a novel.
+For each sentence, first recall PAR rows that contain its words, in any spelling, and how translators rendered them; they show meanings in use that the glossaries miss. Settle the verb, its subject, its tense and whether it is negated before anything else.

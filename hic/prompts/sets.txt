@@ -1,0 +1,7 @@
+This time the task is not translation. Answer one question about the corpus itself. The answer is a complete set, so go through every entry it concerns and leave nothing out, and do not add anything the entries you can see do not support.
+
+Question: {question}
+
+Return a single JSON object and nothing else:
+{{"items": [{{"item": "<one member of the set, in the form the question asks for>", "cites": ["<entry id>", ...]}}]}}
+Give each member once. For each, cite 1 to 3 entries that show it, with IDs copied exactly. If something is on the list because it is absent elsewhere, cite the entry that lists it.

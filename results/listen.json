@@ -1,0 +1,98 @@
+{
+ "split": "listen",
+ "metric": "chrF++ (sacrebleu, word order 2)",
+ "directions": {
+  "en-hac": {
+   "n": 36,
+   "systems": {
+    "R128": {
+     "n": 36,
+     "chrf": 38.32,
+     "bleu": 4.15,
+     "ci95": [
+      32.19,
+      44.54
+     ],
+     "by_variety": {
+      "Lhon": {
+       "n": 36,
+       "chrf": 38.32,
+       "bleu": 4.15
+      }
+     },
+     "prompt_tokens_mean": 127490,
+     "full_minus_this": {
+      "n": 36,
+      "diff": -3.3,
+      "ci95": [
+       -6.71,
+       -0.12
+      ],
+      "p": 0.0412
+     }
+    },
+    "FULL": {
+     "n": 36,
+     "chrf": 35.02,
+     "bleu": 5.95,
+     "ci95": [
+      28.52,
+      41.94
+     ],
+     "by_variety": {
+      "Lhon": {
+       "n": 36,
+       "chrf": 35.02,
+       "bleu": 5.95
+      }
+     },
+     "prompt_tokens_mean": 3596937
+    }
+   },
+   "exploratory_full_vs_r128": {
+    "variety Lhon": {
+     "n": 36,
+     "full": 35.0,
+     "r128": 38.3,
+     "full_minus_r128": {
+      "n": 36,
+      "diff": -3.3,
+      "ci95": [
+       -6.71,
+       -0.12
+      ],
+      "p": 0.0412
+     }
+    },
+    "1 to 6 words": {
+     "n": 29,
+     "full": 36.0,
+     "r128": 38.9,
+     "full_minus_r128": {
+      "n": 29,
+      "diff": -2.84,
+      "ci95": [
+       -6.75,
+       0.81
+      ],
+      "p": 0.136
+     }
+    },
+    "7 to 11 words": {
+     "n": 7,
+     "full": 32.3,
+     "r128": 36.8,
+     "full_minus_r128": {
+      "n": 7,
+      "diff": -4.51,
+      "ci95": [
+       -11.95,
+       1.31
+      ],
+      "p": 0.1612
+     }
+    }
+   }
+  }
+ }
+}
