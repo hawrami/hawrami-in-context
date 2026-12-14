@@ -1,6 +1,6 @@
 # Hawrami In-Context
 
-Hawrami (ISO 639-3 `hac`) is an endangered Iranian language spoken along the Iran-Iraq border, with very little software that supports it. This project puts
+Hawrami (ISO 639-3 `hac`) is an endangered Kurdish language spoken along the Iran-Iraq border, with very little software that supports it. This project puts
 3.6 million tokens about it into one Savant prompt: a reference grammar, glossaries, transcribed stories, the New Testament, prose by
 a Hawrami writer, and about 20,000 other translated sentences. Savant then translates in both directions and answers questions about the corpus as a
 whole, such as which verbs in the verb list never occur in any story. Nothing is trained, and the whole-corpus version has no search index. Every answer cites
