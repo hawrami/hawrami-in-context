@@ -1,0 +1,158 @@
+{
+ "listen/FULL": {
+  "requests": 8,
+  "median_seconds": 84,
+  "fastest": 27,
+  "slowest": 231,
+  "cache_hits": 7,
+  "median_seconds_hit": 81,
+  "median_seconds_miss": 231,
+  "most_cached": [
+   3596800,
+   3596943
+  ]
+ },
+ "listen/R128": {
+  "requests": 8,
+  "median_seconds": 49,
+  "fastest": 13,
+  "slowest": 173,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 49,
+  "most_cached": [
+   0,
+   128388
+  ]
+ },
+ "sets/FULL": {
+  "requests": 13,
+  "median_seconds": 922,
+  "fastest": 618,
+  "slowest": 1495,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 922,
+  "most_cached": [
+   0,
+   3596723
+  ]
+ },
+ "sets/R128": {
+  "requests": 13,
+  "median_seconds": 29,
+  "fastest": 3,
+  "slowest": 150,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 29,
+  "most_cached": [
+   256,
+   119733
+  ]
+ },
+ "sets/R128F": {
+  "requests": 13,
+  "median_seconds": 134,
+  "fastest": 26,
+  "slowest": 921,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 134,
+  "most_cached": [
+   256,
+   117004
+  ]
+ },
+ "sets/R500": {
+  "requests": 13,
+  "median_seconds": 102,
+  "fastest": 35,
+  "slowest": 491,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 102,
+  "most_cached": [
+   0,
+   488503
+  ]
+ },
+ "sets/R500F": {
+  "requests": 13,
+  "median_seconds": 235,
+  "fastest": 54,
+  "slowest": 698,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 235,
+  "most_cached": [
+   0,
+   489543
+  ]
+ },
+ "test/C0": {
+  "requests": 100,
+  "median_seconds": 81,
+  "fastest": 6,
+  "slowest": 387,
+  "cache_hits": 18,
+  "median_seconds_hit": 74,
+  "median_seconds_miss": 81,
+  "most_cached": [
+   256,
+   617
+  ]
+ },
+ "test/FULL": {
+  "requests": 100,
+  "median_seconds": 237,
+  "fastest": 22,
+  "slowest": 997,
+  "cache_hits": 87,
+  "median_seconds_hit": 223,
+  "median_seconds_miss": 450,
+  "most_cached": [
+   3596800,
+   3596999
+  ]
+ },
+ "test/R128": {
+  "requests": 100,
+  "median_seconds": 89,
+  "fastest": 31,
+  "slowest": 364,
+  "cache_hits": 0,
+  "median_seconds_hit": null,
+  "median_seconds_miss": 89,
+  "most_cached": [
+   256,
+   129747
+  ]
+ },
+ "test/T128": {
+  "requests": 24,
+  "median_seconds": 155,
+  "fastest": 101,
+  "slowest": 294,
+  "cache_hits": 22,
+  "median_seconds_hit": 154,
+  "median_seconds_miss": 182,
+  "most_cached": [
+   129792,
+   129878
+  ]
+ },
+ "test/T512": {
+  "requests": 29,
+  "median_seconds": 165,
+  "fastest": 99,
+  "slowest": 265,
+  "cache_hits": 28,
+  "median_seconds_hit": 171,
+  "median_seconds_miss": 145,
+  "most_cached": [
+   517120,
+   517204
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-# point | English | Hawrami (Luhon, spelling H). Written for this project and reviewed by a fluent Hawrami speaker.
+# point | English | Hawrami (Luhon, spelling H). Written for this project: drafted with an AI assistant and reviewed by the author, who understands spoken Hawrami.
 wanting | I want bread; I do not want water. | من نانم گەرەکا، ئاوم گەرەک نیا.
 wanting | The boy wants a book. | کوڕەکە کتێبێوش گەرەکا.
 wanting | What do you want? | چێشت گەرەکا؟

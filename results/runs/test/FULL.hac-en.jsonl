@@ -1,0 +1,250 @@
+{"id": "hac-test-00063", "hyp": "She sent the intermediary to discuss the request and the terms of the separation.", "cites": ["VRB 103", "HEW §6.2.1", "HEW §10.1.1.1"], "prompt_tokens": 3596936}
+{"id": "hac-test-00511", "hyp": "Then he came out from the front of the house.", "cites": ["HEW §10.2.1", "HEW §10.1.3", "VRB 1"], "prompt_tokens": 3596936}
+{"id": "hac-test-00958", "hyp": "They all flew and kissed the ground.", "cites": ["VRB 159", "HEW §11.1.2", "HLX 306"], "prompt_tokens": 3596936}
+{"id": "hac-test-00379", "hyp": "I wish I had a little of your gold now.", "cites": ["HLX 484", "HEW §9.2.5.2", "HEW §10.2.2.1"], "prompt_tokens": 3596936}
+{"id": "hac-test-00331", "hyp": "I did not see a single person.", "cites": ["HEW §9.1.6", "HEW §11.1.2", "HLX 494"], "prompt_tokens": 3596936}
+{"id": "hac-test-00376", "hyp": "He stopped and carefully closed his eyes. This was the beginning.", "cites": ["HLX 618", "VRB 17", "HEW §9.4.7", "LHN 5"], "prompt_tokens": 3596967}
+{"id": "hac-test-00839", "hyp": "Now he had stopped speaking, but he had picked up his cross and waited until the helpless man spoke to him.", "cites": ["HLX 618", "HEW §9.4.7", "HEW §4.1.6"], "prompt_tokens": 3596967}
+{"id": "hac-test-00071", "hyp": "I don't want to talk about it any more.", "cites": ["LHN 6", "NEW 187", "HEW §13.1.1.1"], "prompt_tokens": 3596967}
+{"id": "hac-test-00192", "hyp": "You had better say that he is no longer my servant as of tomorrow morning.", "cites": ["HEW §7.1.4", "LHN 4", "HLX 1016"], "prompt_tokens": 3596967}
+{"id": "hac-test-00653", "hyp": "Then a letter passed, and no opportunity came of it at all.", "cites": ["HLX 103", "HEW §8.5.2.2", "LHN 9"], "prompt_tokens": 3596967}
+{"id": "hac-test-00865", "hyp": "It was an outburst of anger that had not left him for a long time.", "cites": ["HEW §9.1.4", "HEW §9.4.7", "HLX 205"], "prompt_tokens": 3596974}
+{"id": "hac-test-00488", "hyp": "For this is what death is like: one goes out of memory.", "cites": ["HLX 414", "HLX 596", "HEW §9.2.2"], "prompt_tokens": 3596974}
+{"id": "hac-test-00873", "hyp": "They had sent me on that pleasant journey to see some of the sights.", "cites": ["HLX 517", "HEW §9.4.7", "HLX 1105"], "prompt_tokens": 3596974}
+{"id": "hac-test-00276", "hyp": "It is nearly twelve o'clock.", "cites": ["HLX 868", "HEW §7.2.1", "PAR 1096"], "prompt_tokens": 3596974}
+{"id": "hac-test-00885", "hyp": "I felt a sense of satisfaction when I saw myself firmly settled on the ground.", "cites": ["HEW §6.4", "HLX 817", "HEW §9.4.7"], "prompt_tokens": 3596974}
+{"id": "hac-test-00479", "hyp": "It was not long before both of us fell asleep.", "cites": ["HLX 503", "HLX 715", "HEW §9.4.1"], "prompt_tokens": 3596954}
+{"id": "hac-test-00837", "hyp": "But he flushed at how much I needed to be with him.", "cites": ["HLX 894", "HEW §7.1.1.2", "HEW §9.2.2"], "prompt_tokens": 3596954}
+{"id": "hac-test-00061", "hyp": "He came up the stairs to the street door.", "cites": ["HLX 740", "HLX 68", "HLX 803"], "prompt_tokens": 3596954}
+{"id": "hac-test-00211", "hyp": "At that very moment, your black one was not there.", "cites": ["HEW §9.2.1", "HEW §4.1.6"], "prompt_tokens": 3596954}
+{"id": "hac-test-00094", "hyp": "Nothing remained of it but bones.", "cites": ["HLX 142", "HEW §9.2.1"], "prompt_tokens": 3596954}
+{"id": "hac-test-00869", "hyp": "Perhaps he had made it public.", "cites": ["HEW §9.4.7", "LRN 10", "HEW §11.1.2.1"], "prompt_tokens": 3596998}
+{"id": "hac-test-00395", "hyp": "I had not seen my dog that day, and it had made my stomach turn.", "cites": ["HEW §9.4.7", "LHN 8", "HLX 1001"], "prompt_tokens": 3596998}
+{"id": "hac-test-00771", "hyp": "I left my town behind and began to wander through the fields.", "cites": ["HEW §8.2", "HLX 180", "HLX 296"], "prompt_tokens": 3596998}
+{"id": "hac-test-00482", "hyp": "That morning only this letter had arrived.", "cites": ["HLX 645", "HLX 8", "HEW §9.4.7"], "prompt_tokens": 3596998}
+{"id": "hac-test-00547", "hyp": "They reached the pile of firewood and the tree; I slipped behind it, and in that way they came out behind the man.", "cites": ["HLX 403", "HLX 158", "HLX 1089", "HEW §10.1.1.2"], "prompt_tokens": 3596998}
+{"id": "hac-test-00672", "hyp": "On his face sits wisdom, and in his hand strength.", "cites": ["HLX 115", "VRB 142", "HEW §10.1.2"], "prompt_tokens": 3596951}
+{"id": "hac-test-00232", "hyp": "Unfortunately, there is nothing.", "cites": ["PAR 5766", "HEW §9.2.1", "HEW §6.6"], "prompt_tokens": 3596951}
+{"id": "hac-test-00810", "hyp": "I must go into the depths of the tunnel until I can perform its magic.", "cites": ["VRB 116", "VRB 211", "HEW §9.3.2"], "prompt_tokens": 3596951}
+{"id": "hac-test-00475", "hyp": "She thought it over, and her face fell in despair.", "cites": ["HLX 834", "HEW §8.2", "HEW §9.4.3"], "prompt_tokens": 3596951}
+{"id": "hac-test-00713", "hyp": "He began chopping it into pieces with a small hammer.", "cites": ["HEW §8.2", "HEW §9.4.1", "HEW §7.1.2.7"], "prompt_tokens": 3596951}
+{"id": "hac-test-00099", "hyp": "I am not the speaker you take me for.", "cites": ["LRN 6", "LRN 8", "HEW §6.2.1", "HEW §9.2.1"], "prompt_tokens": 3596947}
+{"id": "hac-test-00598", "hyp": "And with a 'Come!' he sent him to the door.", "cites": ["LHN 18", "LRN 12", "HEW §8.2", "VRB 116"], "prompt_tokens": 3596947}
+{"id": "hac-test-00103", "hyp": "I still think that night you hated him so much that you could never get over it.", "cites": ["LHN 9", "LRN 8", "HEW §6.2.1", "HEW §9.2.1"], "prompt_tokens": 3596947}
+{"id": "hac-test-00602", "hyp": "His health had given out at the shore.", "cites": ["LHN 10", "LRN 12", "HEW §4.1.3"], "prompt_tokens": 3596947}
+{"id": "hac-test-00272", "hyp": "Not a hair was left on his face.", "cites": ["HEW §4.1.2.1", "HLX 115", "HEW §4.1.5"], "prompt_tokens": 3596947}
+{"id": "hac-test-00009", "hyp": "In truth, Clyde had been a prisoner.", "cites": ["HEW §9.4.7", "HEW §9.2.2"], "prompt_tokens": 3596953}
+{"id": "hac-test-00879", "hyp": "He knew that only a little while remained before he reached the ground.", "cites": ["HLX 576", "HLX 123", "HLX 1110", "HLX 1129"], "prompt_tokens": 3596953}
+{"id": "hac-test-00644", "hyp": "From the reports that were available, the talk and the evening were all about it.", "cites": ["HLX 1076", "HLX 790", "HLX 1052", "HEW §5.9.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00836", "hyp": "But all of it must be exactly in the manner of a human being.", "cites": ["HEW §5.9.1", "HLX 465", "HEW §9.1.2"], "prompt_tokens": 3596953}
+{"id": "hac-test-00136", "hyp": "I want the truth, the truth!", "cites": ["LHN 6", "HLX 290"], "prompt_tokens": 3596953}
+{"id": "hac-test-00412", "hyp": "It has to be eaten; there is no way round it.", "cites": ["LHN 7", "HLX 1177"], "prompt_tokens": 3596945}
+{"id": "hac-test-00214", "hyp": "First, because her particular pleasure is to go about in no sort of order at all, dressed anyhow.", "cites": ["PAR 469", "LHN 3", "LHN 9"], "prompt_tokens": 3596945}
+{"id": "hac-test-00866", "hyp": "I cannot manage it alone.", "cites": ["LHN 4", "NEW 6", "HEW §10.1.4"], "prompt_tokens": 3596945}
+{"id": "hac-test-00575", "hyp": "I have a little strength left, my father knows that.", "cites": ["LHN 5", "NEW 76", "HEW §9.2.3.1"], "prompt_tokens": 3596945}
+{"id": "hac-test-00047", "hyp": "The woodland has now turned to grey ash instead of green.", "cites": ["LHN 1", "PAR 1115", "HLX 1094"], "prompt_tokens": 3596945}
+{"id": "hac-test-00824", "hyp": "By then the whirlwind had grown very gentle.", "cites": ["HEW §9.4.7", "HLX 103", "HEW §10.2.2.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00128", "hyp": "I'm not a thief, but I don't kill thieves.", "cites": ["LHN 4", "HEW §9.3.1", "VRB 107"], "prompt_tokens": 3596953}
+{"id": "hac-test-00907", "hyp": "Dressed entirely in black, in a brand-new suit with a white collar.", "cites": ["HEW §5.3.2", "HLX 125", "HEW §7.1.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00415", "hyp": "That was how death came.", "cites": ["HEW §9.2.2", "HEW §14.3.1", "HEW §8.1.1.7"], "prompt_tokens": 3596953}
+{"id": "hac-test-00956", "hyp": "A bunch of sea flowers lay in a glass on the table.", "cites": ["HEW §10.1.1.2", "HEW §9.4.3", "HEW §4.1.4"], "prompt_tokens": 3596953}
+{"id": "hac-test-00143", "hyp": "I said nothing.", "cites": ["PAR 28", "LRN 9", "HEW §9.4.1"], "prompt_tokens": 3596959}
+{"id": "hac-test-00351", "hyp": "Perhaps he can steer the ship and take it to its owner.", "cites": ["VRB 298", "VRB 211", "HLX 839", "LHN 7"], "prompt_tokens": 3596959}
+{"id": "hac-test-00699", "hyp": "But the blind man pulled me closer to him with a single movement of his arm.", "cites": ["HLX 524", "HEW §4.1.3", "LRN 9"], "prompt_tokens": 3596959}
+{"id": "hac-test-00550", "hyp": "He wanted to tell him of the loyalty and respect he had for him, he said.", "cites": ["NEW 8", "LHN 6", "LHN 8"], "prompt_tokens": 3596959}
+{"id": "hac-test-00168", "hyp": "I sighed and gave him my key.", "cites": ["HEW §3.2.2", "VRB 101", "LRN 9"], "prompt_tokens": 3596959}
+{"id": "hac-test-00843", "hyp": "He could neither die nor sleep.", "cites": ["HEW §9.1.5", "VRB 211", "HEW §9.1.4"], "prompt_tokens": 3596944}
+{"id": "hac-test-00165", "hyp": "This is what is left over.", "cites": ["LHN 13", "HLX 591"], "prompt_tokens": 3596944}
+{"id": "hac-test-00517", "hyp": "He waited all day for him to come.", "cites": ["HEW §10.2.2.4", "HEW §9.4.8", "HLX 591"], "prompt_tokens": 3596944}
+{"id": "hac-test-00976", "hyp": "I was conscious of a feeling of freedom, as though I had no responsibility.", "cites": ["HEW §9.2.5.2", "HEW §9.1.4", "LHN 8"], "prompt_tokens": 3596944}
+{"id": "hac-test-00980", "hyp": "Because it grows stronger every day.", "cites": ["HEW §10.2.2.4", "HLX 802", "HLX 101"], "prompt_tokens": 3596944}
+{"id": "hac-test-00220", "hyp": "That man who had settled there to work has been driven far away.", "cites": ["HLX 125", "HLX 373", "HEW §9.4.7"], "prompt_tokens": 3596948}
+{"id": "hac-test-00559", "hyp": "I have come here to lend you a hand and to save my father's life.", "cites": ["HLX 8", "HLX 147", "HLX 314"], "prompt_tokens": 3596948}
+{"id": "hac-test-00527", "hyp": "They paused until they had sounded each other out.", "cites": ["HLX 618", "HLX 1122", "HEW §6.5"], "prompt_tokens": 3596948}
+{"id": "hac-test-00577", "hyp": "At first they were all over each other, but they soon ate and fell asleep.", "cites": ["HLX 1013", "HLX 1066", "HEW §9.4.1"], "prompt_tokens": 3596948}
+{"id": "hac-test-00915", "hyp": "When you come to see me.", "cites": ["VRB 1", "HLX 212", "HEW §9.3.1"], "prompt_tokens": 3596948}
+{"id": "hac-test-00975", "hyp": "By my cleverness, that fortune of twenty thousand pounds came into my hands.", "cites": ["HEW §9.4.1", "HEW §6.2.1", "HLX 1068", "HLX 397"], "prompt_tokens": 3596959}
+{"id": "hac-test-00998", "hyp": "The first man came hurrying along the canal.", "cites": ["HEW §7.2.3", "VRB 208", "HEW §10.1.1.2"], "prompt_tokens": 3596959}
+{"id": "hac-test-00279", "hyp": "He stopped in the room and tried to draw his pistol.", "cites": ["LHN 8", "HEW §9.4.1", "HEW §11.1.2.1"], "prompt_tokens": 3596959}
+{"id": "hac-test-00170", "hyp": "I could not move my arm at all.", "cites": ["LHN 7", "LHN 4", "HEW §9.1.4"], "prompt_tokens": 3596959}
+{"id": "hac-test-00374", "hyp": "I have something to say to you.", "cites": ["HEW §9.2.3.1", "HLX 142", "HEW §8.2"], "prompt_tokens": 3596959}
+{"id": "hac-test-00519", "hyp": "He came hurrying to the window he had opened.", "cites": ["VRB 1", "HEW §14.1", "HEW §8.5.2.2", "HEW §11.1.2"], "prompt_tokens": 3596906}
+{"id": "hac-test-00875", "hyp": "In the end he gained more confidence.", "cites": ["VRB 61", "HEW §10.1.3", "HEW §7.1.1.1"], "prompt_tokens": 3596906}
+{"id": "hac-test-00176", "hyp": "It does not move.", "cites": ["VRB 284", "HEW §9.1.4", "HEW §9.3.1"], "prompt_tokens": 3596906}
+{"id": "hac-test-00240", "hyp": "This one has the last word.", "cites": ["HLX 540", "HLX 790", "HEW §7.2.1"], "prompt_tokens": 3596906}
+{"id": "hac-test-00413", "hyp": "He could not control himself.", "cites": ["VRB 211", "VRB 61", "HEW §9.1.4"], "prompt_tokens": 3596906}
+{"id": "hac-test-00310", "hyp": "Someone else was waiting for me.", "cites": ["HEW §9.3.1", "HEW §6.2.1", "LRN 7"], "prompt_tokens": 3596958}
+{"id": "hac-test-00402", "hyp": "A sharp blow struck my back and I spun around.", "cites": ["HLX 1013", "HLX 296", "HEW §8.5.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00979", "hyp": "I am going with the other one.", "cites": ["VRB 116", "HLX 964", "HEW §9.3.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00943", "hyp": "But this time he attracted so much attention that he could not help himself.", "cites": ["HLX 299", "HEW §9.4.1", "HEW §11.1.2.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00784", "hyp": "He had not taken a deep breath before his breathing became short and he was gasping for air.", "cites": ["VRB 101", "HLX 484", "HEW §8.2"], "prompt_tokens": 3596958}
+{"id": "hac-test-00262", "hyp": "Help is coming.", "cites": ["LHN 3", "HEW §9.3.1", "HEW §6.2.1"], "prompt_tokens": 3596919}
+{"id": "hac-test-00526", "hyp": "He calmly took his medicine.", "cites": ["VRB 61", "HEW §9.4.1", "HEW §6.2.1"], "prompt_tokens": 3596919}
+{"id": "hac-test-00265", "hyp": "As soon as he is safely away, I will tell you.", "cites": ["PAR 1297", "HEW §9.3.1", "LHN 3"], "prompt_tokens": 3596919}
+{"id": "hac-test-00506", "hyp": "You rarely drink tea at that hour.", "cites": ["PAR 122", "HLX 110", "VRB 229", "HEW §9.3.1"], "prompt_tokens": 3596919}
+{"id": "hac-test-00969", "hyp": "I have a lot of wealth in the bank.", "cites": ["HEW §9.2.3.1", "HEW §10.1.2"], "prompt_tokens": 3596919}
+{"id": "hac-test-00507", "hyp": "We will think about it at the end of the sea voyage.", "cites": ["LHN 3", "HLX 414", "LHN 12"], "prompt_tokens": 3596992}
+{"id": "hac-test-00576", "hyp": "I made up my mind that until lunchtime I would stay in the boat, counting the few carvings for instruction and the like, ashamed.", "cites": ["LHN 8", "HEW §8.2", "LHN 13"], "prompt_tokens": 3596992}
+{"id": "hac-test-00112", "hyp": "Perhaps the marriage will happen soon.", "cites": ["HEW §9.3.1.3", "LHN 3", "HLX 572"], "prompt_tokens": 3596992}
+{"id": "hac-test-00883", "hyp": "For there is no great insistence that the first share of the loot is the best.", "cites": ["HEW §9.2.1", "LHN 19", "HLX 949"], "prompt_tokens": 3596992}
+{"id": "hac-test-00190", "hyp": "On the day of the trial he promised him that he would say the same thing to him.", "cites": ["LHN 8", "HEW §9.4.1", "LHN 18"], "prompt_tokens": 3596992}
+{"id": "hac-test-00217", "hyp": "He can hardly lift the bucket.", "cites": ["VRB 211", "HEW §9.3.1", "LHN 3"], "prompt_tokens": 3597004}
+{"id": "hac-test-00931", "hyp": "A blazing fire lit up the area for miles around.", "cites": ["HLX 28", "HEW §9.3.1", "LRN 3"], "prompt_tokens": 3597004}
+{"id": "hac-test-00800", "hyp": "One can say that ours is the age of the steamship and the railway, but it is also the age of the worst of the railway.", "cites": ["VRB 211", "VRB 232", "HEW §9.3.1"], "prompt_tokens": 3597004}
+{"id": "hac-test-00640", "hyp": "He gives them what they want.", "cites": ["HLX 152", "HEW §9.3.1", "LRN 3"], "prompt_tokens": 3597004}
+{"id": "hac-test-00921", "hyp": "Especially after the second murder, nobody waited.", "cites": ["HEW §9.1.6", "HEW §9.4.1"], "prompt_tokens": 3597004}
+{"id": "hac-test-00654", "hyp": "I cleaned it and said to him, 'My story is written.'", "cites": ["HEW §11.1.2", "HEW §9.4.3", "HEW §5.3.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00114", "hyp": "The whole importance of classification lies only in its words.", "cites": ["HEW §5.3.1", "HEW §4.1.6", "LHN 13"], "prompt_tokens": 3596958}
+{"id": "hac-test-00133", "hyp": "There must be no mistake in it.", "cites": ["HEW §9.1.4", "HEW §9.2.5.2", "HEW §10.1.2", "LHN 4"], "prompt_tokens": 3596958}
+{"id": "hac-test-00442", "hyp": "He said that he would get down to his work.", "cites": ["HEW §11.1.2", "HEW §8.2", "HEW §9.4.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00072", "hyp": "I must warn you that this is the bigger one in the room.", "cites": ["HEW §9.1.3", "HEW §7.1.4", "HEW §6.7.1", "HEW §5.3.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00359", "hyp": "Let him be granted leave to lord it over life, liberty, property, and mankind!", "cites": ["HEW §9.3.2", "HEW §9.2.5.2", "HLX 152"], "prompt_tokens": 3596955}
+{"id": "hac-test-00779", "hyp": "until we go and throw it away.", "cites": ["HLX 296", "VRB 242", "HEW §8.5.2.2"], "prompt_tokens": 3596955}
+{"id": "hac-test-00740", "hyp": "I was getting tired, so I said, 'Let me die and be done with it.'", "cites": ["VRB 119", "HEW §9.3.4", "HEW §9.3.2", "HLX 596"], "prompt_tokens": 3596955}
+{"id": "hac-test-00384", "hyp": "He was covered with wounds and bruises.", "cites": ["HLX 1121", "HEW §9.2.5.1"], "prompt_tokens": 3596955}
+{"id": "hac-test-00210", "hyp": "He stopped and looked around him.", "cites": ["HLX 618", "HLX 189", "HLX 952"], "prompt_tokens": 3596955}
+{"id": "hac-test-00051", "hyp": "He hated being in the crowd.", "cites": ["LHN 8", "LHN 20", "LHN 13", "HEW §9.1.4"], "prompt_tokens": 3596953}
+{"id": "hac-test-00282", "hyp": "But this time they all came.", "cites": ["HEW §9.4.1", "HEW §9.1.7"], "prompt_tokens": 3596953}
+{"id": "hac-test-00697", "hyp": "How can a woman bring her child into the world with honor?", "cites": ["HLX 13", "HEW §6.7.4", "HEW §9.1.2"], "prompt_tokens": 3596953}
+{"id": "hac-test-00926", "hyp": "I know that it will have an effect on me and on the whole committee as well.", "cites": ["HLX 2", "HEW §9.2", "HEW §11.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00423", "hyp": "He did not understand this thing either.", "cites": ["HLX 142", "HEW §9.1.4", "HEW §9.4.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00619", "hyp": "Because he showed disrespect to that old man, who had never done anyone any harm.", "cites": ["HLX 1134", "HEW §9.4.7", "LHN 8"], "prompt_tokens": 3596950}
+{"id": "hac-test-00535", "hyp": "He took the first of them as well.", "cites": ["HLX 245", "HLX 299", "HEW §5.3.1"], "prompt_tokens": 3596950}
+{"id": "hac-test-00175", "hyp": "He cut both his hands against his chest.", "cites": ["HLX 97", "HLX 180", "HEW §2.3.2"], "prompt_tokens": 3596950}
+{"id": "hac-test-00734", "hyp": "I thought it over again, and decided he could not go on.", "cites": ["HEW §9.3.6", "HLX 933", "HEW §9.3.2"], "prompt_tokens": 3596950}
+{"id": "hac-test-00129", "hyp": "He calmly took it out.", "cites": ["HEW §8.5.1", "HLX 54", "HEW §10.1.1.1"], "prompt_tokens": 3596950}
+{"id": "hac-test-00533", "hyp": "I give my life in service to you.", "cites": ["VRB 34", "HEW §9.3.1", "HLX 314"], "prompt_tokens": 3596940}
+{"id": "hac-test-00781", "hyp": "The moral high ground lay with the powers of that age, and that is what helped them.", "cites": ["HEW §10.1.1", "HEW §4.1.3", "HEW §14.1"], "prompt_tokens": 3596940}
+{"id": "hac-test-00895", "hyp": "One of these directly creates the other.", "cites": ["HEW §6.3.2", "HEW §9.3.1", "HEW §10.1.1"], "prompt_tokens": 3596940}
+{"id": "hac-test-00858", "hyp": "Perhaps he is still, hopefully, leaving it to fate.", "cites": ["HEW §9.3.1", "VRB 5", "HEW §10.1.1"], "prompt_tokens": 3596940}
+{"id": "hac-test-00345", "hyp": "The bell rang again.", "cites": ["HEW §8.4.2", "HEW §5.3.1", "HEW §4.1.3"], "prompt_tokens": 3596940}
+{"id": "hac-test-00244", "hyp": "It seemed to her that her soul had left her body, and she swore and resolved to take up this trial.", "cites": ["HEW §9.4.3", "HEW §6.2.1", "HEW §9.3.2", "LHN 10"], "prompt_tokens": 3596992}
+{"id": "hac-test-00623", "hyp": "I flung myself down into the grass.", "cites": ["VRB 242", "HLX 1168", "HEW §8.5.2.1"], "prompt_tokens": 3596992}
+{"id": "hac-test-00293", "hyp": "Everyone wanted it all the more.", "cites": ["LHN 6", "HLX 306", "HEW §7.1.4"], "prompt_tokens": 3596992}
+{"id": "hac-test-00939", "hyp": "I said it on purpose to make you laugh.", "cites": ["HLX 1016", "HEW §9.3.1", "LHN 18"], "prompt_tokens": 3596992}
+{"id": "hac-test-00928", "hyp": "I have them all round the edge of my circle, five inches high, to prevent anything from getting in.", "cites": ["HEW §7.2.1", "HEW §10.1.3", "HLX 190"], "prompt_tokens": 3596992}
+{"id": "hac-test-00586", "hyp": "He had put on very bad clothes; they did not suit him, and his behaviour did not match his clothes either.", "cites": ["HEW §10.1.4", "HLX 503", "HEW §9.4.3", "HLX 1087"], "prompt_tokens": 3596967}
+{"id": "hac-test-00229", "hyp": "No one has the right to object.", "cites": ["HLX 359", "HEW §9.2.3.1", "HEW §9.1.4", "HLX 489"], "prompt_tokens": 3596967}
+{"id": "hac-test-00093", "hyp": "Both of them could not be first, because the staircase only takes one man up at a time.", "cites": ["LHN 7", "HEW §9.3.6", "HEW §9.2.5", "HLX 489"], "prompt_tokens": 3596967}
+{"id": "hac-test-00065", "hyp": "At the man's command, they separated.", "cites": ["VRB 3", "HEW §10.1.1.1", "HEW §5.3.1", "HLX 752"], "prompt_tokens": 3596967}
+{"id": "hac-test-00106", "hyp": "But he had forgotten the sugar cube.", "cites": ["HLX 775", "HLX 414", "HLX 918"], "prompt_tokens": 3596967}
+{"id": "hac-test-00542", "hyp": "At that time there were many of them.", "cites": ["HLX 276", "HEW §9.2.3"], "prompt_tokens": 3596923}
+{"id": "hac-test-00417", "hyp": "He went inside and took the firewood from him.", "cites": ["HLX 1110", "HLX 403", "HLX 841"], "prompt_tokens": 3596923}
+{"id": "hac-test-00613", "hyp": "I neither wept nor wailed nor mourned; I took off my clothes.", "cites": ["HLX 305", "HEW §9.4.1"], "prompt_tokens": 3596923}
+{"id": "hac-test-00821", "hyp": "After supper, I went to my uncle's.", "cites": ["HLX 648", "HLX 1052", "HLX 568"], "prompt_tokens": 3596923}
+{"id": "hac-test-00994", "hyp": "Stop bringing things that are not yours.", "cites": ["HLX 231", "HLX 34", "HEW §9.2.1"], "prompt_tokens": 3596923}
+{"id": "hac-test-00754", "hyp": "Or he saw the leader's head, which perhaps he was thinking of now.", "cites": ["HEW §6.1.2", "HEW §9.4.3", "HEW §10.2.2.1", "HEW §13.1.1.2"], "prompt_tokens": 3596946}
+{"id": "hac-test-00868", "hyp": "Her hope had been taken away, and she was left an outcast, with shame and hope.", "cites": ["HEW §6.2.1", "HEW §8.4.2", "HEW §9.4.3", "HEW §10.1.1.1"], "prompt_tokens": 3596946}
+{"id": "hac-test-00624", "hyp": "They are under human kingship.", "cites": ["HLX 694", "HEW §4.2.1.1", "HEW §10.1.3"], "prompt_tokens": 3596946}
+{"id": "hac-test-00207", "hyp": "When I went through the tunnel.", "cites": ["LHN 8", "LHN 18", "HLX 79", "HEW §9.4.1"], "prompt_tokens": 3596946}
+{"id": "hac-test-00634", "hyp": "So that you may be sure that no one has seen him.", "cites": ["LHN 5", "HEW §6.1.2", "HEW §6.2.1", "HEW §9.4.3"], "prompt_tokens": 3596946}
+{"id": "hac-test-00606", "hyp": "I hope you will be respectable, and that your friend will be satisfied with you.", "cites": ["HLX 811", "HLX 817", "HEW §9.2.5"], "prompt_tokens": 3596965}
+{"id": "hac-test-00820", "hyp": "I heard a voice behind me, like the voice of a very busy man.", "cites": ["HLX 170", "HLX 373", "HLX 734"], "prompt_tokens": 3596965}
+{"id": "hac-test-00465", "hyp": "He knew that he had not yet breathed his last.", "cites": ["PAR 291", "HEW §10.2.3", "VRB 277"], "prompt_tokens": 3596965}
+{"id": "hac-test-00149", "hyp": "I laid him in his arms, safe and sound.", "cites": ["HLX 77", "HLX 684", "HEW §8.5.2.1"], "prompt_tokens": 3596965}
+{"id": "hac-test-00993", "hyp": "I need a few jewels now; I will do it myself.", "cites": ["HEW §6.4", "VRB 98", "HLX 290"], "prompt_tokens": 3596965}
+{"id": "hac-test-00569", "hyp": "He went towards the cart with Bremai.", "cites": ["HLX 560", "HEW §10.1.1.1"], "prompt_tokens": 3596937}
+{"id": "hac-test-00274", "hyp": "Never have I seen more than five men who knew each other.", "cites": ["HEW §7.2.1", "HEW §6.5", "HLX 752", "HLX 1122"], "prompt_tokens": 3596937}
+{"id": "hac-test-00157", "hyp": "Now I remember it perfectly.", "cites": ["HLX 442", "HLX 414"], "prompt_tokens": 3596937}
+{"id": "hac-test-00026", "hyp": "Suddenly, with a sinking heart, I knew that this was the last year of my life.", "cites": ["HLX 840", "HLX 1122", "HLX 625"], "prompt_tokens": 3596937}
+{"id": "hac-test-00035", "hyp": "which was painful and burdensome for him", "cites": ["HEW §3.1.1", "HLX 799", "HLX 2"], "prompt_tokens": 3596937}
+{"id": "hac-test-00397", "hyp": "I thought you must know where he is going.", "cites": ["LHN 7", "HLX 1122"], "prompt_tokens": 3596965}
+{"id": "hac-test-00941", "hyp": "It was at the side of that room in which the princess had lain down.", "cites": ["HEW §14.1", "HEW §9.4.7"], "prompt_tokens": 3596965}
+{"id": "hac-test-00418", "hyp": "Listen: it is true for both of them.", "cites": ["HLX 318", "HLX 805", "HLX 101"], "prompt_tokens": 3596965}
+{"id": "hac-test-00938", "hyp": "For there is no poet who does not think himself the best poet in the world.", "cites": ["LRN 8", "LHN 20", "HLX 1122"], "prompt_tokens": 3596965}
+{"id": "hac-test-00770", "hyp": "That misfortune had taken hold of his heart.", "cites": ["HLX 299", "HEW §9.4.1", "HLX 201"], "prompt_tokens": 3596965}
+{"id": "hac-test-00350", "hyp": "All his servants had gone.", "cites": ["HLX 687", "HEW §9.4.7", "HEW §9.1.4"], "prompt_tokens": 3596899}
+{"id": "hac-test-00166", "hyp": "I have no patience left.", "cites": ["HLX 258", "HEW §9.4.3", "LHN 10"], "prompt_tokens": 3596899}
+{"id": "hac-test-00271", "hyp": "There is a share and a sofa.", "cites": ["HEW §9.2.3", "HEW §4.1.5"], "prompt_tokens": 3596899}
+{"id": "hac-test-00258", "hyp": "He was very pleased.", "cites": ["HEW §9.2", "HEW §7.1.1.2"], "prompt_tokens": 3596899}
+{"id": "hac-test-00730", "hyp": "Perhaps we always think like that.", "cites": ["HEW §6.3.4", "HEW §9.3.1"], "prompt_tokens": 3596899}
+{"id": "hac-test-00914", "hyp": "Look at the boy again: do not point at the girl in the oven's smoke.", "cites": ["PAR 4740", "HLX 107", "HEW §8.5.2.2", "HEW §5.3.2"], "prompt_tokens": 3596981}
+{"id": "hac-test-00717", "hyp": "Was it not many things that he refused to accept?", "cites": ["NEW 25", "LRN 8", "HEW §9.4.1", "PAR 109"], "prompt_tokens": 3596981}
+{"id": "hac-test-00529", "hyp": "He must go to a place where there is a doctor and a hand and a thingummy.", "cites": ["NEW 10", "LHN 7", "PAR 1974", "HLX 216"], "prompt_tokens": 3596981}
+{"id": "hac-test-00055", "hyp": "Because of the rain there was much destruction, because of the defeat.", "cites": ["PAR 4969", "HLX 25", "HEW §9.4.1", "HEW §4.2.1.1"], "prompt_tokens": 3596981}
+{"id": "hac-test-00949", "hyp": "Although, from their point of view, social equality is always harmful.", "cites": ["HLX 1059", "PAR 4564", "HLX 590", "HEW §10.1.1.1"], "prompt_tokens": 3596981}
+{"id": "hac-test-00630", "hyp": "I saw that it was not from the wound.", "cites": ["HLX 212", "LHN 8", "LHN 4"], "prompt_tokens": 3597061}
+{"id": "hac-test-00074", "hyp": "He took great pains to have the places at the table arranged in order for the ceremony.", "cites": ["LHN 8", "LHN 12", "LHN 13"], "prompt_tokens": 3597061}
+{"id": "hac-test-00400", "hyp": "He fell back into his chair.", "cites": ["VRB 99", "LHN 12", "LHN 13"], "prompt_tokens": 3597061}
+{"id": "hac-test-00899", "hyp": "Each moment a spark went out and was seen no more, and became a shadowy thing; just so the walls and ceiling of the ruined house remained in a silence of the spirit.", "cites": ["VRB 123", "HEW §8.4.2", "HEW §8.5.2.2"], "prompt_tokens": 3597061}
+{"id": "hac-test-00463", "hyp": "Although he had said he would set about it, he had gone and fallen asleep.", "cites": ["HEW §9.4.7", "LHN 8", "LHN 18"], "prompt_tokens": 3597061}
+{"id": "hac-test-00008", "hyp": "He gave me a threatening order.", "cites": ["HLX 185", "HEW §9.4.1", "HEW §4.1.3"], "prompt_tokens": 3596912}
+{"id": "hac-test-00525", "hyp": "Once again he tricked him.", "cites": ["VRB 253", "HEW §8.4.1", "HEW §9.4.1"], "prompt_tokens": 3596912}
+{"id": "hac-test-00250", "hyp": "How much longer must I put up with you?", "cites": ["HEW §9.3.2", "HEW §9.2.3.1", "HEW §2.3.2"], "prompt_tokens": 3596912}
+{"id": "hac-test-00639", "hyp": "He clapped a heavy hand on his head and chest.", "cites": ["HLX 180", "HLX 799", "HEW §9.4.1", "HEW §4.1.3"], "prompt_tokens": 3596912}
+{"id": "hac-test-00764", "hyp": "He was an influential personality in this great border region.", "cites": ["HEW §4.1.3", "HEW §9.2.2", "HEW §10.1.1.2"], "prompt_tokens": 3596912}
+{"id": "hac-test-00079", "hyp": "She had used it for the upbringing and training of her son.", "cites": ["HEW §8.2", "HLX 535", "HEW §5.3.1"], "prompt_tokens": 3596955}
+{"id": "hac-test-00339", "hyp": "I saw a little child in my dream and woke up.", "cites": ["HLX 1032", "HLX 1053", "VRB 73"], "prompt_tokens": 3596955}
+{"id": "hac-test-00978", "hyp": "Until the Party openly gave it up, its power would be there to be taken at any time.", "cites": ["HEW §14.4.1", "HEW §9.3.2", "HEW §10.1.1"], "prompt_tokens": 3596955}
+{"id": "hac-test-00153", "hyp": "He stood before us, furious and trembling.", "cites": ["VRB 618", "HLX 111", "HEW §10.1.3"], "prompt_tokens": 3596955}
+{"id": "hac-test-00068", "hyp": "I never saw it again.", "cites": ["VRB 42", "HEW §9.1.4", "HEW §10.2.2.4"], "prompt_tokens": 3596955}
+{"id": "hac-test-00913", "hyp": "You know how good it feels.", "cites": ["HEW §9.2.3", "HEW §4.1.1.4", "HEW §6.7.2"], "prompt_tokens": 3596975}
+{"id": "hac-test-00197", "hyp": "He was quite right to reject my suggestion that I was wrong.", "cites": ["LHN 8", "LHN 10", "HEW §11.1.2.1"], "prompt_tokens": 3596975}
+{"id": "hac-test-00643", "hyp": "He hurriedly put the skin into his bag.", "cites": ["VRB 144", "LHN 8", "HEW §6.2.2"], "prompt_tokens": 3596975}
+{"id": "hac-test-00804", "hyp": "This conversation is certainly both pleasant and useful for the intellectual reader.", "cites": ["VRB 1027", "HEW §7.1.1.2", "HEW §5.3.2"], "prompt_tokens": 3596975}
+{"id": "hac-test-00334", "hyp": "I pointed to the picture.", "cites": ["LHN 8", "HEW §11.1.2.1", "HEW §6.2.2"], "prompt_tokens": 3596975}
+{"id": "hac-test-00963", "hyp": "Many icons were lined up.", "cites": ["LHN 13", "HEW §4.1.2"], "prompt_tokens": 3596932}
+{"id": "hac-test-00876", "hyp": "He had sunk back into the trap.", "cites": ["HEW §9.4.7", "LHN 10"], "prompt_tokens": 3596932}
+{"id": "hac-test-00571", "hyp": "He was so close that I could feel the heat and his breath on my face and lips.", "cites": ["HEW §6.2.1", "HEW §9.1.7"], "prompt_tokens": 3596932}
+{"id": "hac-test-00122", "hyp": "that the young man’s pockets were full of papers.", "cites": ["LHN 13", "LHN 14"], "prompt_tokens": 3596932}
+{"id": "hac-test-00454", "hyp": "Come and give me your opinion.", "cites": ["LHN 16", "HEW §9.3.3", "HLX 152"], "prompt_tokens": 3596932}
+{"id": "hac-test-00688", "hyp": "Gently, with a half-smile, he acknowledged the plea for forgiveness.", "cites": ["HLX 667", "HLX 1170", "HEW §9.4.1"], "prompt_tokens": 3596993}
+{"id": "hac-test-00618", "hyp": "Then I tiptoed toward the front door of the house.", "cites": ["PAR 1404", "HLX 1107", "HEW §10.1.1"], "prompt_tokens": 3596993}
+{"id": "hac-test-00556", "hyp": "It was a place where once again feasting, rejoicing, and an abundance of food began beyond measure.", "cites": ["HLX 455", "HLX 1013", "HLX 237", "HEW §8.2"], "prompt_tokens": 3596993}
+{"id": "hac-test-00816", "hyp": "Heroically, he seized the reins and the bullet, in such a way that the state would fall to him.", "cites": ["HEW §9.4.3", "LHN 10", "HLX 990"], "prompt_tokens": 3596993}
+{"id": "hac-test-00237", "hyp": "Until now they had been brothers.", "cites": ["HLX 91", "HEW §4.1.2"], "prompt_tokens": 3596993}
+{"id": "hac-test-00040", "hyp": "When his purse fell into the hands of thieves.", "cites": ["LHN 13", "HEW §4.1.3", "LHN 5"], "prompt_tokens": 3596982}
+{"id": "hac-test-00982", "hyp": "I won’t give it to her, whether she likes it or not.", "cites": ["LHN 4", "HLX 152", "HEW §9.1.4"], "prompt_tokens": 3596982}
+{"id": "hac-test-00745", "hyp": "I was so taken aback by the change that at first I could only watch in silence.", "cites": ["HLX 933", "LHN 7", "HEW §9.3.5"], "prompt_tokens": 3596982}
+{"id": "hac-test-00803", "hyp": "At that time we had nothing.", "cites": ["LHN 5", "HEW §9.2.1", "HEW §9.2.2"], "prompt_tokens": 3596982}
+{"id": "hac-test-00433", "hyp": "I only remember that I was questioned by the witnesses.", "cites": ["LHN 8", "HLX 720", "HLX 414"], "prompt_tokens": 3596982}
+{"id": "hac-test-00354", "hyp": "His mother helped him twice.", "cites": ["NEW 9", "HEW §6.2.2", "HEW §9.4.1"], "prompt_tokens": 3596934}
+{"id": "hac-test-00610", "hyp": "You're too good for him, if you want him.", "cites": ["HEW §7.1.4", "NEW 8", "HEW §6.2.1"], "prompt_tokens": 3596934}
+{"id": "hac-test-00512", "hyp": "He had made both the wall and the ground wet.", "cites": ["HEW §9.4.7", "VRB 98", "HEW §4.1.3"], "prompt_tokens": 3596934}
+{"id": "hac-test-00277", "hyp": "When I was eighteen years old.", "cites": ["HEW §9.2", "HEW §14.4.1"], "prompt_tokens": 3596934}
+{"id": "hac-test-00075", "hyp": "This too is a reward for his mother.", "cites": ["HEW §5.3.1", "HEW §4.1.3"], "prompt_tokens": 3596934}
+{"id": "hac-test-00086", "hyp": "They tore at his clothes and skin with all their might.", "cites": ["HEW §9.4.1", "HEW §4.1.3", "HLX 758"], "prompt_tokens": 3596958}
+{"id": "hac-test-00551", "hyp": "Riders and footmen set out together on the road.", "cites": ["HEW §10.1.3", "HEW §9.4.1", "HLX 540"], "prompt_tokens": 3596958}
+{"id": "hac-test-00673", "hyp": "Starting at the roof and working down to the foundation.", "cites": ["HEW §8.2", "HEW §10.1.1.2", "HEW §5.3.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00147", "hyp": "I know that very well.", "cites": ["PAR 225", "PAR 302", "HLX 1074", "LHN 3"], "prompt_tokens": 3596958}
+{"id": "hac-test-00694", "hyp": "The sooner you go somewhere else, the better.", "cites": ["HEW §7.1.4", "HLX 1074", "HEW §14.4.1"], "prompt_tokens": 3596958}
+{"id": "hac-test-00817", "hyp": "Provided that he does not want to do anything that would be morally or legally wrong.", "cites": ["LHN 6", "LHN 18", "HEW §9.3.2"], "prompt_tokens": 3596992}
+{"id": "hac-test-00275", "hyp": "Can you be so hard-hearted as to let me suffer like this?", "cites": ["VRB 211", "HLX 201", "HEW §8.2"], "prompt_tokens": 3596992}
+{"id": "hac-test-00495", "hyp": "He took the blow bravely.", "cites": ["LHN 8", "VRB 229", "HEW §11.1.2"], "prompt_tokens": 3596992}
+{"id": "hac-test-00067", "hyp": "Afterwards he dragged himself on to some stones.", "cites": ["HLX 968", "VRB 101", "LHN 12"], "prompt_tokens": 3596992}
+{"id": "hac-test-00555", "hyp": "Then, at that, he shouted, turned to the other, took his hand, and held it out in front of him.", "cites": ["HEW §10.1.2", "HLX 180", "HLX 67"], "prompt_tokens": 3596992}
+{"id": "hac-test-00808", "hyp": "Time passes while one sits idle.", "cites": ["HLX 1046", "HLX 180", "HLX 683", "HLX 560"], "prompt_tokens": 3596937}
+{"id": "hac-test-00733", "hyp": "I am ignorant and charming, and I have plenty of money to take with me.", "cites": ["HLX 1135", "HLX 1136", "HEW §12.3.2", "HLX 67"], "prompt_tokens": 3596937}
+{"id": "hac-test-00033", "hyp": "He stayed there until nearly nightfall.", "cites": ["HLX 103", "HLX 926", "HLX 677", "HLX 905", "HLX 591"], "prompt_tokens": 3596937}
+{"id": "hac-test-00761", "hyp": "when the fire had turned black.", "cites": ["HLX 28", "HLX 884", "HEW §9.4.7"], "prompt_tokens": 3596937}
+{"id": "hac-test-00159", "hyp": "I raised my hand so that his apology would be accepted.", "cites": ["HLX 180", "HLX 71", "HEW §2.3.3.1", "PAR 443", "HEW §8.4.2"], "prompt_tokens": 3596937}
+{"id": "hac-test-00366", "hyp": "It was clear from his voice that he had his wits about him.", "cites": ["HLX 414", "HEW §6.2.2", "HEW §10.1.2"], "prompt_tokens": 3596953}
+{"id": "hac-test-00443", "hyp": "So I knew from his face and manner that I had got it right about this.", "cites": ["HLX 834", "HEW §9.1.7", "HEW §4.1.3"], "prompt_tokens": 3596953}
+{"id": "hac-test-00707", "hyp": "He took your work into the office and went to his room as well.", "cites": ["HEW §10.1.2", "HLX 470", "HEW §9.4.1"], "prompt_tokens": 3596953}
+{"id": "hac-test-00185", "hyp": "I was moved to win his friendship one last time.", "cites": ["HEW §9.4.1", "HLX 101", "HEW §6.2.2"], "prompt_tokens": 3596953}
+{"id": "hac-test-00409", "hyp": "I was hopeful when the flower came.", "cites": ["HLX 1039", "HLX 8", "HEW §9.2.5"], "prompt_tokens": 3596953}
+{"id": "hac-test-00160", "hyp": "He took one or two deep breaths.", "cites": ["PAR 291"], "prompt_tokens": 3596980}
+{"id": "hac-test-00749", "hyp": "He needed neither moon nor sun to shine within him.", "cites": ["HLX 569", "HEW §10.1.3"], "prompt_tokens": 3596980}
+{"id": "hac-test-00450", "hyp": "He tried to paint it with the colour I had not seen, and painted the rest of the ceiling too.", "cites": ["PAR 1857", "HLX 814"], "prompt_tokens": 3596980}
+{"id": "hac-test-00335", "hyp": "He came out looking embarrassed.", "cites": ["HLX 8", "HEW §10.1.2"], "prompt_tokens": 3596980}
+{"id": "hac-test-00719", "hyp": "I dragged the bed over and said angrily that I was dissatisfied with that job.", "cites": ["VRB 101", "HEW §8.5.2.1", "HEW §11.1.2.1"], "prompt_tokens": 3596980}
+{"id": "hac-test-00224", "hyp": "In the ballroom on the first floor, the floor had gone down to the courtyard.", "cites": ["HEW §9.3.1.1", "HEW §10.1.3"], "prompt_tokens": 3596973}
+{"id": "hac-test-00448", "hyp": "I must think about what lies ahead for me.", "cites": ["LHN 7", "HLX 290", "HEW §9.3.2"], "prompt_tokens": 3596973}
+{"id": "hac-test-00110", "hyp": "The water, too, is not spent in vain and without purpose.", "cites": ["HLX 27", "HEW §13.2", "HEW §9.2.1"], "prompt_tokens": 3596973}
+{"id": "hac-test-00622", "hyp": "He did not want to open it, for he knew that they had seen me.", "cites": ["HLX 290", "HEW §9.3.2", "HEW §11.1.2"], "prompt_tokens": 3596973}
+{"id": "hac-test-00188", "hyp": "Now her nerves had become terribly taut.", "cites": ["HEW §9.4.3", "HEW §7.1.1"], "prompt_tokens": 3596973}
+{"id": "hac-test-00968", "hyp": "He spent his spare time getting rich through the work of a singer.", "cites": ["HLX 188", "HLX 489", "HEW §8.2"], "prompt_tokens": 3596944}
+{"id": "hac-test-00790", "hyp": "It happened that he was ready for it.", "cites": ["HLX 9", "HEW §9.2.5.1"], "prompt_tokens": 3596944}
+{"id": "hac-test-00198", "hyp": "I am not afraid of his trickery.", "cites": ["LHN 4", "LHN 8", "HEW §6.2.1"], "prompt_tokens": 3596944}
+{"id": "hac-test-00679", "hyp": "Because now you are very much in love too.", "cites": ["HLX 1039", "HEW §8.2"], "prompt_tokens": 3596944}
+{"id": "hac-test-00154", "hyp": "He went toward the hill and disappeared from sight.", "cites": ["HEW §10.1.3", "HEW §8.5.2.2", "HLX 323"], "prompt_tokens": 3596944}
+{"id": "hac-test-00570", "hyp": "He cut across the road and hurried away.", "cites": ["VRB 17", "HLX 803", "HEW §9.4.7"], "prompt_tokens": 3596985}
+{"id": "hac-test-00574", "hyp": "After a while the teacher came in and forced us to drop everything and leave.", "cites": ["HEW §9.4.1", "LHN 8", "LHN 12"], "prompt_tokens": 3596985}
+{"id": "hac-test-00729", "hyp": "I never liked it when he didn't do what I asked.", "cites": ["HLX 162", "HEW §9.1.4", "HEW §9.4.1"], "prompt_tokens": 3596985}
+{"id": "hac-test-00782", "hyp": "But on the contrary, he spoke so wisely that he convinced the priest that he was wise.", "cites": ["HEW §14.3.3", "LHN 18", "HLX 150"], "prompt_tokens": 3596985}
+{"id": "hac-test-00514", "hyp": "He stuck his finger into the ground.", "cites": ["HLX 180", "HEW §10.1.2", "HEW §9.4.1"], "prompt_tokens": 3596985}
+{"id": "hac-test-00123", "hyp": "Something like an apple came under my foot.", "cites": ["HLX 844", "HLX 693", "HEW §10.1.2"], "prompt_tokens": 3596928}
+{"id": "hac-test-00120", "hyp": "His heart was on the point of stopping.", "cites": ["HLX 201", "HEW §9.2.5.1"], "prompt_tokens": 3596928}
+{"id": "hac-test-00491", "hyp": "I was a little better, too.", "cites": ["HLX 1074", "HEW §9.2.2", "LHN 5"], "prompt_tokens": 3596928}
+{"id": "hac-test-00826", "hyp": "I have never asked forgiveness for that unpleasant business.", "cites": ["HLX 1170", "HEW §9.4.3", "HEW §9.1.4"], "prompt_tokens": 3596928}
+{"id": "hac-test-00478", "hyp": "That night I wanted to sleep, but he asked me, “Do you have that book?”", "cites": ["LHN 6", "HEW §9.3.2", "HEW §6.2.1", "HLX 513"], "prompt_tokens": 3596928}

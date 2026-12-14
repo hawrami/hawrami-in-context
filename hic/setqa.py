@@ -204,12 +204,16 @@ def score() -> None:
     cov_file = pack.ROOT / "results/sets_coverage.json"
     cov = json.loads(cov_file.read_text()) if cov_file.exists() else {}
     res = {}
+    published = not any(path(c).exists() for c in CONDS)  # a fresh clone: score the published answers, change nothing
+    where = (lambda c: pack.ROOT / f"results/runs/sets/{c}.jsonl") if published else path
     for cond in CONDS:
-        if path(cond).exists():
-            got = {r["id"]: r for r in map(json.loads, open(path(cond), encoding="utf-8"))}
+        if where(cond).exists():
+            got = {r["id"]: r for r in map(json.loads, open(where(cond), encoding="utf-8"))}
             if all(q["id"] in got for q in qs):  # a condition that is still running is left out
                 res[cond] = {q["id"]: grade(q, got[q["id"]]["items"]) for q in qs}
     conds = [c for c in CONDS if c in res]
+    if not conds:
+        raise SystemExit("No finished runs to score: run `hic sets run` first. results/ was left unchanged.")
     ids = [q["id"] for q in qs if all(q["id"] in res[c] for c in conds)]
     L = ["# Whole-corpus questions", "", f"{len(ids)} questions, frozen before any call (docs/set_questions.md). Task added after validation.", "",
          "| Condition | Recall | Precision | F1 | Citation shows the item | Evidence in view |", "| --- | --- | --- | --- | --- | --- |"]
@@ -241,6 +245,9 @@ def score() -> None:
         cv = " / ".join(f"{cov[c][i]:.0%}" if c in cov else "-" for c in ("R128", "R500"))
         L.append(f"| {i} | {res[conds[0]][i]['true']} | " + " | ".join(
             f"{res[c][i]['recall']:.0%} / {res[c][i]['precision']:.0%}" for c in conds) + f" | {cv} |")
+    if published:
+        print("\n".join(L) + "\n\nScored from the published answers in results/runs/sets. results/ was left unchanged.")
+        return
     (pack.ROOT / "results/sets.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     (pack.ROOT / "results/sets.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print("\n".join(L))

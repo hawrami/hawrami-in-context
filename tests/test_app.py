@@ -1,11 +1,23 @@
 import json
 
+import pytest
 from fastapi.testclient import TestClient
 
 from app import server
 from hic import client
 
 c = TestClient(server.app)
+
+
+@pytest.fixture(autouse=True)
+def key(monkeypatch):
+    monkeypatch.setenv("SUBQ_API_KEY", "test-only")  # client.complete is faked below, so nothing is ever sent
+
+
+def test_without_a_key_the_page_points_to_recorded_runs(monkeypatch):
+    monkeypatch.delenv("SUBQ_API_KEY")
+    r = c.post("/api/translate", json={"text": "apple", "mode": "full"})
+    assert r.status_code == 400 and "recorded runs" in r.json()["detail"]
 
 
 def events(r):

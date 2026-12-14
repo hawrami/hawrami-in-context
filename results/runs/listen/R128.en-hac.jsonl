@@ -1,0 +1,36 @@
+{"id": "listen-039-ft", "hyp": "یانەو من نزیکوو ڕووبارەکەیە.", "cites": ["PAR 3728", "NEW 79", "HLX 1107"], "prompt_tokens": 127763}
+{"id": "listen-030-ft", "hyp": "چایەکە فرە گەرما.", "cites": ["NEW 68", "HLX 110", "BIT 8295"], "prompt_tokens": 127763}
+{"id": "listen-028-ft", "hyp": "پەرداخێ ئاوی پەیم بارە.", "cites": ["HLX 13", "PAR 610", "PAR 706", "PAR 265"], "prompt_tokens": 127763}
+{"id": "listen-018-ft", "hyp": "کناچەکێ گەرەکش نیا وەرۆ.", "cites": ["LHN 6", "NEW 7", "HLX 1013"], "prompt_tokens": 127763}
+{"id": "listen-012-ft", "hyp": "بازارەکە ئارۆ قوڵف کریاوە.", "cites": ["BIT 473", "NEW 109", "PAR 316"], "prompt_tokens": 127763}
+{"id": "listen-097-ft", "hyp": "جوتیارێ گەنم هامنەنە دروێنە کەرا.", "cites": ["PAR 1191", "HLX 289", "HLX 335", "NT 897"], "prompt_tokens": 128097}
+{"id": "listen-023-ft", "hyp": "من ئارۆ فرە مانیانا.", "cites": ["NEW 71", "HLX 570", "HLX 276", "HLX 15"], "prompt_tokens": 128097}
+{"id": "listen-034-ft", "hyp": "ئانە فرە گرانا.", "cites": ["HLX 10", "HLX 304", "BIT 2606"], "prompt_tokens": 128097}
+{"id": "listen-002-ft", "hyp": "فرە سوپاست کەرونێ.", "cites": ["PAR 844", "PAR 1170", "HLX 276"], "prompt_tokens": 128097}
+{"id": "listen-027-ft", "hyp": "وەرەتاو درەوشیۆوە و هەوا گەرمە.", "cites": ["PAR 495", "NT 729", "HLX 291"], "prompt_tokens": 128097}
+{"id": "listen-082-ft", "hyp": "وشەیە تازە فێرەم کەرە.", "cites": ["PAR 683", "NT 915", "HLX 936"], "prompt_tokens": 128292}
+{"id": "listen-026-ft", "hyp": "وەروە جادەکەش پۆشنا.", "cites": ["HLX 1033", "VRB 170", "PAR 1864", "LRN 9"], "prompt_tokens": 128292}
+{"id": "listen-060-ft", "hyp": "ئاڎێ هەرگیز دەریاشا نەدیەبێ.", "cites": ["PAR 4357", "PAR 570", "LRN 9"], "prompt_tokens": 128292}
+{"id": "listen-070-ft", "hyp": "کرێڵەکەم گم کەرد.", "cites": ["PAR 3731", "PAR 641", "LRN 9"], "prompt_tokens": 128292}
+{"id": "listen-096-ft", "hyp": "ئاوی هانەکە سەرد و شیرینە.", "cites": ["HLX 27", "HLX 338", "HLX 859", "HLX 919", "NEW 68"], "prompt_tokens": 128292}
+{"id": "listen-031-ft", "hyp": "ئی نانە تازەن.", "cites": ["NEW 17", "HEW §5.3.3", "HEW §9.2.3"], "prompt_tokens": 127367}
+{"id": "listen-000-ft", "hyp": "سڵام، چنی هەنی؟", "cites": ["HLX 874", "LHN 17", "HEW §9.2.3"], "prompt_tokens": 127367}
+{"id": "listen-072-ft", "hyp": "ئاد جە براکەیش بەرزتەرە.", "cites": ["LHN 19", "HLX 72", "HLX 91"], "prompt_tokens": 127367}
+{"id": "listen-013-ft", "hyp": "من سەبای ملو پەی بازاڕی.", "cites": ["HLX 848", "PAR 5191", "LRN 7"], "prompt_tokens": 127367}
+{"id": "listen-045-ft", "hyp": "چێگە نیشەرە.", "cites": ["HLX 683", "HLX 127", "HEW §8.5.2.1"], "prompt_tokens": 127367}
+{"id": "listen-050-ft", "hyp": "سەعات چەنە؟", "cites": ["HLX 868", "HLX 121"], "prompt_tokens": 127771}
+{"id": "listen-079-ft", "hyp": "جلێش سوورە.", "cites": ["PAR 201", "HLX 894", "HEW §7.1"], "prompt_tokens": 127771}
+{"id": "listen-043-ft", "hyp": "تکایە بەرەکە کەرەوە.", "cites": ["NEW 107", "PAR 443", "HLX 489"], "prompt_tokens": 127771}
+{"id": "listen-059-ft", "hyp": "ئاڎ ئارۆ نەلوا پەی مەکتەب.", "cites": ["NEW 35", "HLX 15", "PAR 4540"], "prompt_tokens": 127771}
+{"id": "listen-055-ft", "hyp": "دڵم پەی دەگایم تەنگەن.", "cites": ["PAR 1463", "HLX 165", "LRN 6"], "prompt_tokens": 127771}
+{"id": "listen-067-ft", "hyp": "دەنگ مەکەرە.", "cites": ["PAR 82", "HLX 170", "VRB 98"], "prompt_tokens": 128388}
+{"id": "listen-062-ft", "hyp": "چی خەمبارنی؟", "cites": ["HEW §6.7.3", "HLX 140", "PAR 1753"], "prompt_tokens": 128388}
+{"id": "listen-029-ft", "hyp": "چای گەرەکتا؟", "cites": ["NEW 3", "LHN 6", "HLX 110"], "prompt_tokens": 128388}
+{"id": "listen-037-ft", "hyp": "دە مەیێ هەنێ دلێ کێڵگەکەنە.", "cites": ["HLX 164", "HLX 609", "HLX 200", "NT 175"], "prompt_tokens": 128388}
+{"id": "listen-098-ft", "hyp": "متیەم خاستەرین دۆلمە کەرۆ.", "cites": ["HLX 605", "VRB 98", "PAR 5173", "PAR 1115"], "prompt_tokens": 128388}
+{"id": "listen-020-ft", "hyp": "تکایە بە هێواشی قسێ کەرە.", "cites": ["PAR 443", "PAR 251", "PAR 448"], "prompt_tokens": 110375}
+{"id": "listen-063-ft", "hyp": "فرە وەشحاڵەنا کە وینووت.", "cites": ["PAR 1590", "NEW 71", "HLX 212"], "prompt_tokens": 128176}
+{"id": "listen-085-ft", "hyp": "مامۆساکە فرە میهرەبانا.", "cites": ["PAR 24", "PAR 4596", "HEW §3.3.5"], "prompt_tokens": 128176}
+{"id": "listen-032-ft", "hyp": "نانەو نیمەڕۆیما چەنی برێنج و ماس وارد.", "cites": ["NEW 48", "PAR 5277", "HLX 574", "HLX 648"], "prompt_tokens": 128176}
+{"id": "listen-053-ft", "hyp": "سەفەرەکەت بە سەلامەتی بۆ.", "cites": ["IGT 712", "HLX 849", "HLX 851"], "prompt_tokens": 128176}
+{"id": "listen-033-ft", "hyp": "ئینە چنە بێ؟", "cites": ["HEW §6.7.7", "HLX 135", "HLX 436"], "prompt_tokens": 128176}

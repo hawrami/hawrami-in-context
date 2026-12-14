@@ -1,0 +1,250 @@
+{"id": "hac-test-00376", "hyp": "وەها وەستا و خوە بەسەرەوە کرد، چەمی بە وریایی لەم سەرە داگرت.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00839", "hyp": "ئێسا لە قسە کردن وەستابوو، و تەنها خاچی گرتبوو پەی ئەو بەدبەختە ماچی کەرۆ.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00071", "hyp": "ئەز نەمەوێ دیکە لێ قسە کەم،", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00192", "hyp": "یا بەتر ئەو کە سبەی دیکە خزمەتکاری وێم نابێت", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00653", "hyp": "ئێسا ئەو لەو هێڵە تێپەڕیبوو و نەک تەنها هیچ شتێکی ترسناک نەبوو", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00063", "hyp": "بەڵام ناوبژیوانێ نارد پەی مەرجێل جیابوونەوە ڕێک کەرۆ", "cites": [], "prompt_tokens": 498}
+{"id": "hac-test-00511", "hyp": "من دوا ئەو کەوت چەنە ژوور", "cites": [], "prompt_tokens": 498}
+{"id": "hac-test-00958", "hyp": "هەموو هەڵپەڕیان و خاک ماچ کەرد", "cites": [], "prompt_tokens": 498}
+{"id": "hac-test-00379", "hyp": "ئومێد کەرین تۆ زەردێ چەنە ناو خۆڵ دۆتەوە", "cites": [], "prompt_tokens": 498}
+{"id": "hac-test-00331", "hyp": "من تەنیا یەک نەبووم", "cites": [], "prompt_tokens": 498}
+{"id": "hac-test-00479", "hyp": "ئێمە هەرڐوو زوو نووستیم.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00837", "hyp": "بەڵام ئەو پێداگری کەرد کە فرە پێویستە پەی وێم چەنی ئەو بچم.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00061", "hyp": "چۆ سەر پەلکانە بۆ دەرگایە لە ڕێڕەوێ.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00211", "hyp": "لەو ماوەدا، خاڵی ڕەش وێت نیش", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00094", "hyp": "تەنیا ئێسک بوو لەوێ.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00869", "hyp": "ئەوە کە بە ئاشکراکردنێک تەمام ببێت.", "cites": [], "prompt_tokens": 533}
+{"id": "hac-test-00395", "hyp": "ئەز گورگەکەم بە چاو نەدیە لەو ڕۆژەوە کە دەستم لێ ڐا.", "cites": [], "prompt_tokens": 533}
+{"id": "hac-test-00771", "hyp": "ئەز لە شار چووم و دەست پێ کەرتم بە گەڕان لە کێڵگە.", "cites": [], "prompt_tokens": 533}
+{"id": "hac-test-00482", "hyp": "ئەو بەیانی، چۆن ڕوویدا، تەنها ئەم نامەیە بوو.", "cites": [], "prompt_tokens": 533}
+{"id": "hac-test-00547", "hyp": "ئەوان گەیشتنە ئەو کۆمەڵە دارەی کە لە بەردەم درەختم بوو، و لە پشتی خزاندن، و ئیتر دووبارە لەسەر پیاوان زاڵ بوون.", "cites": [], "prompt_tokens": 533}
+{"id": "hac-test-00865", "hyp": "بە قینێک کە فرە وەخت هەڵگریتبوو، دەرپڕی.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00488", "hyp": "چونکە فەرامۆشی مەرگ بوو.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00873", "hyp": "ئەوی ناردبوو پەی ئەم سواریە خۆشە کە چەند تازییەک ببینێت.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00276", "hyp": "دوازدە نزیکە پەی ڕۆیشتن.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00885", "hyp": "کەمێک خۆشی هەسا کەردم کە وێم لەسەر خاکی توند دیت.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00672", "hyp": "وە برۆش دانایی نیشتبوو، وە دەسش هێز بوو.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00232", "hyp": "ئەترسم هیچ نەهە.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00810", "hyp": "ئەبێ بچمە قووڵی ناو تونێل، تا جادوو کەرۆم.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00475", "hyp": "ئەو بیر کەرڐ و نائومێدی گەڕایەوە پەی وێش.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00713", "hyp": "سەرەتا کەرد شکاندنی چەنی چەکوشێکی بچووک.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00099", "hyp": "وەتامت کە من واعز نیم", "cites": [], "prompt_tokens": 502}
+{"id": "hac-test-00598", "hyp": "و کەشیش چەنی ئەو بەرە دەرگە ڕۆیشت", "cites": [], "prompt_tokens": 502}
+{"id": "hac-test-00103", "hyp": "هەر فکر کەرۆ کە تۆ ئەو شەوە ناخۆش بووی و هەرگیز هیوام نەبوو کە ببەخشمەت", "cites": [], "prompt_tokens": 502}
+{"id": "hac-test-00602", "hyp": "لە وشکانی تەندروستی وێش لە ڐەست چوو بوو", "cites": [], "prompt_tokens": 502}
+{"id": "hac-test-00272", "hyp": "هەموو موی لە دەمی ڕۆیشتبوو", "cites": [], "prompt_tokens": 502}
+{"id": "hac-test-00009", "hyp": "ئەو ئەوەندە بە ڕاستی دڵگیر بوو.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00879", "hyp": "پەی، دیت چەند کەم پێویست بوو تا پێکانی وێش بە تووندی دانێ.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00644", "hyp": "چە گێڕانەوەی تری، کە گفتوگۆی ئەو ئێوارەیە گشتی بوو.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00836", "hyp": "بەڵام ڕێک لە هەر بەشێکدا وەک مرۆڤێک شێوەکراو.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00136", "hyp": "من ڕاستی دەوێم، ڕاستی!", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00412", "hyp": "ئەو خەوتنی پێویست بوو، ناچار بوو.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00214", "hyp": "سەرەتا چونکە طەبعی وێش ڕێی پێ نەدا بە جۆرێکی تر جل بپۆشۆ.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00866", "hyp": "نەتوانم ئێرە تەنیا بمێنم.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00575", "hyp": "ڐوێنێ هەواڵم چەنە باوکی ئەو هەبوو.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00047", "hyp": "دارستان ئێستا خۆڵەمێشی بوو بە جێی ڕەش.", "cites": [], "prompt_tokens": 503}
+{"id": "hac-test-00824", "hyp": "تا ئەم وەختە توفان فرە کەم بووبوو.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00128", "hyp": "من دز نیم، ئەما دزم کوژم.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00907", "hyp": "تەواو بە ڕەش، بە جلێکی تەواو نوێ، و چەنی کراواتێکی سپی.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00415", "hyp": "ئەوە بوو پەی بانگ کەردنی مەرگ.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00956", "hyp": "گوڵەباخێک لە گیای دەریا لە کوپێکی شیندا لەسەر مێزە.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00843", "hyp": "نەتوانم ئەوە ڕاگرم و نەتوانم هێواشی کەرم.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00165", "hyp": "ئەمە مەتبەخە.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00517", "hyp": "هەمی ڕۆژ چاوەڕوان کەرد پەی ئەو کە بێت.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00976", "hyp": "ئاگام بە هەستی ئازادی هەبوو، وەک ئەوەی هیچ بەرپرسیاریەتیم نەبوو.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00980", "hyp": "وەک ئەوان کە بە هەموو ڕووانە ئاژەڵی نرخبەرترن.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00143", "hyp": "ئیتر هیچ شتم نەوت.", "cites": [], "prompt_tokens": 513}
+{"id": "hac-test-00351", "hyp": "بەلکو کەشتیەکە پەی کاپتنیش بگەڕێنم.", "cites": [], "prompt_tokens": 513}
+{"id": "hac-test-00699", "hyp": "بەڵام پیاوە کوێرەکە بە یەک جوڵەی قۆڵی ڕاکێشام پەی وێش.", "cites": [], "prompt_tokens": 513}
+{"id": "hac-test-00550", "hyp": "فەرمانی پێ کەرۆ کە وەفا و ڕێزی هەمیشە پەی ئێش نیشان ڐابوو، باس بکات.", "cites": [], "prompt_tokens": 513}
+{"id": "hac-test-00168", "hyp": "هەناسەم کێشا و کلیلم پەی ئەو دا.", "cites": [], "prompt_tokens": 513}
+{"id": "hac-test-00220", "hyp": "که ئەو پیاوەی کارکەر ئەوێ بوو دەرکرا", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00559", "hyp": "من هاتم سوپاست کەم پەی ڕزگارکردنی ژیانی باوکم.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00527", "hyp": "ڕاوەستا چەنی یەک ڕاوێژ کەرن.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00577", "hyp": "ئێمە چەنە یەک گەڕاینەوە، ئەم لا و ئەو لا، و فرە زوو خەوتین.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00915", "hyp": "کە هاتبوویت پەی بینینم", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00519", "hyp": "I can't translate this into Hawrami (Gorani) reliably. I don't have dependable Hawrami grammar and vocabulary for this sentence, and I'd rather not invent words that look plausible but are wrong.", "cites": [], "prompt_tokens": 496}
+{"id": "hac-test-00875", "hyp": "I can't translate this into Hawrami (Gorani) reliably. I don't have dependable Hawrami grammar and vocabulary for this sentence, and I'd rather not invent words that look plausible but are wrong.", "cites": [], "prompt_tokens": 496}
+{"id": "hac-test-00176", "hyp": "I can't translate this into Hawrami (Gorani) reliably. I don't have dependable Hawrami grammar and vocabulary for this sentence, and I'd rather not invent words that look plausible but are wrong.", "cites": [], "prompt_tokens": 496}
+{"id": "hac-test-00240", "hyp": "I can't translate this into Hawrami (Gorani) reliably. I don't have dependable Hawrami grammar and vocabulary for this sentence, and I'd rather not invent words that look plausible but are wrong.", "cites": [], "prompt_tokens": 496}
+{"id": "hac-test-00413", "hyp": "I can't translate this into Hawrami (Gorani) reliably. I don't have dependable Hawrami grammar and vocabulary for this sentence, and I'd rather not invent words that look plausible but are wrong.", "cites": [], "prompt_tokens": 496}
+{"id": "hac-test-00975", "hyp": "پەیدایە کە بیست هەزار پاوەند سەروەتێکی دەست کەوتووە.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00998", "hyp": "یەکەم بوو کە بە ئەسپ پاشەوە لە تەنیشت دۆڵەکە ڕۆیشت.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00279", "hyp": "لە دەروازەدا وەستاندی و هەوڵی کەرۆ دەمانچەکە چەنەش بسەنێت.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00170", "hyp": "نەتوانم هەرگیز ئەوان هەڵگرم.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00374", "hyp": "شتێکم هەیە پەی وتن چەنی تۆ.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00262", "hyp": "ئەوە کۆمەکم کەردایە", "cites": [], "prompt_tokens": 494}
+{"id": "hac-test-00526", "hyp": "ئەو بە هێواشی لەو ساغ بوو.", "cites": [], "prompt_tokens": 494}
+{"id": "hac-test-00265", "hyp": "هەر کاتێک ئەو بە سەلامەتی دوور بوو، پێت وەژم", "cites": [], "prompt_tokens": 494}
+{"id": "hac-test-00506", "hyp": "تۆ بە زەحمەت تامت کەرڐووە لەوەتەی چای دەست پێ کەرڐووە.", "cites": [], "prompt_tokens": 494}
+{"id": "hac-test-00969", "hyp": "پەی من فرە پشک دە بانک هە.", "cites": [], "prompt_tokens": 494}
+{"id": "hac-test-00310", "hyp": "کەسێکێ تر چاوەڕوانی پەی من بوو.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00402", "hyp": "کاتێ نۆکێ لەناکاو و تیژ لە پشتم هەس کردم، و سووڕامەوە", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00979", "hyp": "من چەنی کەسێ تر چم!", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00943", "hyp": "بەڵام ئەم ساعاتە ئەوەندە سەرسامی کرد کە نەتوانی وێش ڕابگرێت.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00784", "hyp": "هەناسەی درێژ نەکرد، زوو هەناسەی بەرز بوو، و کورت وەستا.", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00217", "hyp": "ئەو بە سەخت توانی دەلکە هەڵگرێ.", "cites": [], "prompt_tokens": 520}
+{"id": "hac-test-00931", "hyp": "پەڕەی ئاگر بوون، هەوا ڕووناک کەرد پەی چەند مایل بە دەور.", "cites": [], "prompt_tokens": 520}
+{"id": "hac-test-00800", "hyp": "بەلکو بڵێم، لە سەدەی ئێمەدا کە سەدەی کەشتی هەڵمی و ڕێگای ئاسنینە، بەڵام دووپات کەروم لە سەدەی خراپە و ڕێگای ئاسنین.", "cites": [], "prompt_tokens": 520}
+{"id": "hac-test-00640", "hyp": "باشە، شتێکی پەی ئادە ڐایە کە سەرسوڕمە ئادە کەرۆ.", "cites": [], "prompt_tokens": 520}
+{"id": "hac-test-00921", "hyp": "بەتایبەتی دوای ئەم کوشتنە دووەم، کە بەتەواوی چاوەڕوان نەکراو بوو.", "cites": [], "prompt_tokens": 520}
+{"id": "hac-test-00654", "hyp": "من ئەوە پاک کرد و پەی وێش گوتم کە چیروکێکم نووسیە.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00114", "hyp": "کە گشت مانای گۆرانیێک لە وشەکان دایە", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00133", "hyp": "بێ هیچ هەڵەیەک لێی!", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00442", "hyp": "ئەو گوتی، جارێکی تر هەوڵدا", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00072", "hyp": "دەبێت ئاگادارت بکەم کە لەم ژوورە گەورەترە", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00359", "hyp": "فەرصەتێک لە دەست چوو کە خرا بە دەستی، کە ئەو کەردە بە خاوەنێکی موتڵەقی ژیان و ئازادی و سەروەتی گەلەکەی!", "cites": [], "prompt_tokens": 531}
+{"id": "hac-test-00779", "hyp": "چۆیەن بە دوی ئەو هەتا بیدۆزینەوە، و", "cites": [], "prompt_tokens": 531}
+{"id": "hac-test-00740", "hyp": "من دەس پێکرد بە ماندووین، و وتم پێی کە ئێمە دەبێ بوەستین و پێ بگەڕاینەوە.", "cites": [], "prompt_tokens": 531}
+{"id": "hac-test-00384", "hyp": "هیندە بە برینی کەتلی خواربووە،", "cites": [], "prompt_tokens": 531}
+{"id": "hac-test-00210", "hyp": "پاش بوەستان بۆ سەیرکردنی دەوروبەری وێش،", "cites": [], "prompt_tokens": 531}
+{"id": "hac-test-00507", "hyp": "سەرنجمان پەی سەفەرەکەمان دا.", "cites": [], "prompt_tokens": 528}
+{"id": "hac-test-00576", "hyp": "ئەوسا پێشنیارم کەرد کە تا کاتی نانی ئێوارە وێم چەنی کێشانی چەند وێنەیەکی بچووک پەی بەکاری وێش سەرقاڵ بکەرۆم.", "cites": [], "prompt_tokens": 528}
+{"id": "hac-test-00112", "hyp": "ڕەنگە تەنانەت پێش دەرچوونی لێرە، چەنی ئەو زەواج بکەرۆ؟", "cites": [], "prompt_tokens": 528}
+{"id": "hac-test-00883", "hyp": "چونکە ئەوە تەواو یەقین نییە کە غەنیمەتەکانی یەکەم سەرگەرمی باش ئەبن.", "cites": [], "prompt_tokens": 528}
+{"id": "hac-test-00190", "hyp": "لە ڕۆژی حوکمی وێش کە دایکی وێش هەمان شت پەی ئەو ڕاپۆرت بکەرۆ.", "cites": [], "prompt_tokens": 528}
+{"id": "hac-test-00051", "hyp": "هۆشی ئەو بێزار نەبوو چەنە کۆمەڵی وێش", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00282", "hyp": "بەڵام ئەوە جارە گشت هاتبوو", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00697", "hyp": "هێشتا وەک ژنی ئەو، لە کوێ توانی بە شەرەف وەچەی ئەوان بۆ دونیا بێنێت؟", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00926", "hyp": "من قەبووڵ کەرۆ ئەوە کاریگەری بە من کرد، و بەڕاستی بە گشت کۆمیتەش", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00423", "hyp": "ڕاستییەک کە ئەو لەسەر ئەو کاریگەری کەرڐبوو", "cites": [], "prompt_tokens": 509}
+{"id": "hac-test-00533", "hyp": "ئەز ژیانم پەی خزمەتت ڐەم.", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00781", "hyp": "بەرزییەکی ئەخلاقی بەر ئەوان پاشایانی وەخت کە چەنی ئاو هاوکاری کەرد.", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00895", "hyp": "یەک و یەکێکی ڕاست کەرد.", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00858", "hyp": "بەڵکو هەر بێمە حەسەت کەردن بە چارەنووسی ئاو.", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00345", "hyp": "زەنگ یەک جار دیکە لێڐا.", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00619", "hyp": "بەڵام ئەو ڕێز پەی پیرە پیاوێ نەگرت کو زیان پەی کەس نەکەرڐە بوو.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00535", "hyp": "ئەو ئێترەکانی وەستانڐ.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00175", "hyp": "دەستەکانی وێش چە سەر سینەی وێش پێچا.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00734", "hyp": "دایەم دیسە ئێرە شکا و نەتوانی ئێتر بچوو.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00129", "hyp": "ئەو پەی ئەو چە دەنگێ نەرم وەتی.", "cites": [], "prompt_tokens": 506}
+{"id": "hac-test-00244", "hyp": "بەڵام دەرکەوت کە شتێکی نوێ دە ڕۆحی وێشدا هاتووەتە دنیا، وەک ئەوەی بە وێش بەڵێن بدات کە ئەم تاقیکردنەوە هەڵگرێت.", "cites": [], "prompt_tokens": 526}
+{"id": "hac-test-00623", "hyp": "من دەخرێمە ژێر هەندێ کۆمەڵی تر چەنە گیای هەژار.", "cites": [], "prompt_tokens": 526}
+{"id": "hac-test-00293", "hyp": "هەر ڕووێک دە گەڕەکدا خراپتر دەبوو", "cites": [], "prompt_tokens": 526}
+{"id": "hac-test-00939", "hyp": "من ئەوەم بە مەبەست گوت پەی ئەوەی تۆ شێت بکەم.", "cites": [], "prompt_tokens": 526}
+{"id": "hac-test-00928", "hyp": "من لێوارێکی جووڵاو بە تەواوی خڕ بەستبوو، بە بەرزی پێنج ئینچ، پەی ڕێگری چەنە ڕووداوەکان بکەم.", "cites": [], "prompt_tokens": 526}
+{"id": "hac-test-00542", "hyp": "لە وەختێ کە ئاد فرە بوون.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00417", "hyp": "من دەستم کردە ناو و هێز چەنەش دزیم.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00613", "hyp": "دەست کەر نە بگریا، نە ماتەم کەر، بەڵام بە میکانیکی کڕاسی زەماوەندی دەرکرد.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00821", "hyp": "دوای شێوی مامی پەی ئەوەی", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00994", "hyp": "واز کەرە چەنە ئەوەی کە وێت نییە.", "cites": [], "prompt_tokens": 505}
+{"id": "hac-test-00586", "hyp": "ئاو فرە خراپ پۆشیاو بی، و هەرچەن جێگە وێش شەرمەزار بی، ڕەفتار وێش هەرگیز چەنی جل وێش نەگونجا.", "cites": [], "prompt_tokens": 527}
+{"id": "hac-test-00229", "hyp": "یەک کە ئەم وەختە چەنی سەرگەرم نەبی.", "cites": [], "prompt_tokens": 527}
+{"id": "hac-test-00093", "hyp": "هەردوو ئادە نەتوانا یەکەم بی، پەی پەلەکان تەنیا یەک پیاو هەر جارە وەرگرت.", "cites": [], "prompt_tokens": 527}
+{"id": "hac-test-00065", "hyp": "وە فەرمانی، مێرد وێش جێی هێشت.", "cites": [], "prompt_tokens": 527}
+{"id": "hac-test-00106", "hyp": "ئەما ئاو شەکر فەرامۆش کەرد بی.", "cites": [], "prompt_tokens": 527}
+{"id": "hac-test-00754", "hyp": "یا دینەی ئەو ڕێنمایە لەو سەرە کە ئێسە لە یاد کەرۆ.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00868", "hyp": "ئارەزووی دڵی ئەو بوو کە دەرکراو بگەڕێنێتەوە بۆ پەشیمانی و هیوا.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00624", "hyp": "دەسەڵاتی مرۆ بەسەر وێش.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00207", "hyp": "بەڵام وەختێ لە نێوان ئەم بەردستانە ڕێم کەرد،", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00634", "hyp": "بۆ زانین کە ئەو نەبینراو بوو.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00606", "hyp": "من ئومێدم هەبوو کە تو شەرەفمەند بمانی و پەی یارانت خۆشنوودی ببی،", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00820", "hyp": "من لە پشت وێم دەنگێک بیست، وەک دەنگی دوازدە چۆرەباف لە کار.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00465", "hyp": "ڐیتی کە هێشتا نەفەسی نەبڕیبوو.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00149", "hyp": "ئەوان بە سەلامەتی لە گیرفانی وێش بێخە.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00993", "hyp": "من دەبێ ئێستا چەند زینەتێک لەبەر کەم.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00569", "hyp": "بە ڕاکردن هاتە سەر عەرەبانە", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00274", "hyp": "هەرگیز زێدەتر ژ پێنج پیا نەبوون کە یەکتریان دەزانی", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00157", "hyp": "ئێسە بە ڕوونی بیرم دێتەوە", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00026", "hyp": "بە دڵنیاییەکی لەناکاو و سارد زانیم کە ئەمە ساڵی دواییم بوو", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00035", "hyp": "ئەوە پەی ئەو ناخۆش و سەخت بوو", "cites": [], "prompt_tokens": 500}
+{"id": "hac-test-00350", "hyp": "هەموو خزمەتکارانێ وێش هەمان حاڵی سەرسوڕمانیان هەبوو.", "cites": [], "prompt_tokens": 493}
+{"id": "hac-test-00166", "hyp": "من چەنەش تێر بووم.", "cites": [], "prompt_tokens": 493}
+{"id": "hac-test-00271", "hyp": "ئێمە ئەوەندەمان چەنەش هەیە کە قەنەفەیەک پڕ کەرین!", "cites": [], "prompt_tokens": 493}
+{"id": "hac-test-00258", "hyp": "ئەو فرە خۆشە.", "cites": [], "prompt_tokens": 493}
+{"id": "hac-test-00730", "hyp": "بەڵکو هەمیشە وەک یەک بیر بکەرین.", "cites": [], "prompt_tokens": 493}
+{"id": "hac-test-00397", "hyp": "ئەز ھەر وەھام کەرد کە ئەتۆ بزانێ ئەو بە کام ئاراستە دەچۆ.", "cites": [], "prompt_tokens": 522}
+{"id": "hac-test-00941", "hyp": "دە ژوورێ کە چەنی ئەو ژوورە بوو کە شازادە دەی پاڵ کەوتبوو.", "cites": [], "prompt_tokens": 522}
+{"id": "hac-test-00418", "hyp": "ئەو تەنیاییە کە پەی ھەردوو ئەوان ڕاستی شتەکان بوو.", "cites": [], "prompt_tokens": 522}
+{"id": "hac-test-00938", "hyp": "چونکە ھیچ شاعیرێک نینە کە لوو نەبێ و وەھام نەکەرۆ کە ئەو باشترین شاعیری دونیا ھەرە.", "cites": [], "prompt_tokens": 522}
+{"id": "hac-test-00770", "hyp": "ئەو وەھا بیرکردنەوەی بەدبەختی وێش بە دڵ کەرد.", "cites": [], "prompt_tokens": 522}
+{"id": "hac-test-00914", "hyp": "یەک کوڕی تر پەی سەیر کردنیش، نە واتم چەند کچێک لەو دامەنە وردانەدا", "cites": [], "prompt_tokens": 518}
+{"id": "hac-test-00717", "hyp": "ئەو فرە دەدا ئەگەر پەسەند نەکەرد", "cites": [], "prompt_tokens": 518}
+{"id": "hac-test-00529", "hyp": "ئەو ڐەبێ لە جێگا بێ، لە بن ڐەستی ڐکتۆرێک", "cites": [], "prompt_tokens": 518}
+{"id": "hac-test-00055", "hyp": "بوو بە هەڵاتن لەبەر بارانێکی تێکدەر", "cites": [], "prompt_tokens": 518}
+{"id": "hac-test-00949", "hyp": "هەرچەند هەمیشە، لە ئەوان، وەک هاوتای کۆمەڵایەتی وێش ناسراو", "cites": [], "prompt_tokens": 518}
+{"id": "hac-test-00630", "hyp": "ئێمە بینیمان کە هیچ نیشانێ برینێ نەبوو", "cites": [], "prompt_tokens": 544}
+{"id": "hac-test-00074", "hyp": "ئەو هەموو شتێک کەرد کە مومکین بوو پەی ڕێکخستنی شوێنەکان لە سەر مێزی شەرەف", "cites": [], "prompt_tokens": 544}
+{"id": "hac-test-00400", "hyp": "پاشەوە کەوتن لە کورسی وێش", "cites": [], "prompt_tokens": 544}
+{"id": "hac-test-00899", "hyp": "لە هەمان ئەو کاتە کە شەمە کوژا، و ئەو ون بوو، سێبەرەکان زاڵ بوون بە سەریدا، وەک ئەوەی دیوار و بانی ماڵی ویران کەوتبووە سەر سەری سپی، د بێدەنگیی شەبەقی", "cites": [], "prompt_tokens": 544}
+{"id": "hac-test-00463", "hyp": "هەرچەند کە هەواڵی پێگەیشتبوو، لە سەرەتا، کە ئەو خەوتبوو", "cites": [], "prompt_tokens": 544}
+{"id": "hac-test-00008", "hyp": "ئاو بە سوێند فەرمانی پەی من کەرد کە بچمە ناوەوە", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00525", "hyp": "بەڵام دووبارە بەرەو دواوە ڕایکێشا", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00250", "hyp": "ئەمە چەنی تۆ ڕوون کەرۆم", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00639", "hyp": "دەستێکی قایم بە سەر سنگەی دانا", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00764", "hyp": "ئاو کەسێکی چەند گرنگ بوو چەنەم سازمانە فرە گەورەدا", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00913", "hyp": "ئەز وا زانم کە پەی ئاوێ فرە گەرم دێ.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00197", "hyp": "پێشنیارێک کە ئەز هەڵە بووم کە پێشنیاری کەردم و ئاو فرە ڕاست بوو کە ڕەتی کەردەوە.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00643", "hyp": "ئاو توێکڵی بە پەلە ڐانا ناو گیرفانی وێش.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00804", "hyp": "کە نەتوانێ نەبێ هەم خۆشحاڵکەر و هەم سوودبەخش بووە پەی خوێنەری ڕاستبیر.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00334", "hyp": "ئەز پەی وێنە ئاماژە کەرد.", "cites": [], "prompt_tokens": 507}
+{"id": "hac-test-00079", "hyp": "ئەو ئەوە بەکار هێنا پەی دەرکەردنی وێنەی کوڕی وێش.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00339", "hyp": "من شیار بووم ڐ ژوورێکێ گچکەڐا.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00978", "hyp": "هەتا ئەو لایەنەی وازی چەنە کەرۆ ئاشکرا توانایی وێش دەرخەرۆ، هەر کاتێک بتوانۆ چەنی بەرۆ.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00153", "hyp": "وەستا، تووڕە و لەرزاو، پێش ئێمە.", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00068", "hyp": "من هەرگیز نەبوو دیسان ئەو ببینم!", "cites": [], "prompt_tokens": 512}
+{"id": "hac-test-00688", "hyp": "بە نەرمی، چەنی نیوە خەندەیەک و بۆنێکی ئاشنایی عوزرخوازی.", "cites": [], "prompt_tokens": 517}
+{"id": "hac-test-00618", "hyp": "ئینجا زوو بە پەنجەی پێ بگەڕێوە پەی ڐەرگای پێشەوە.", "cites": [], "prompt_tokens": 517}
+{"id": "hac-test-00556", "hyp": "ئەوێ شایی قەڵەباڵغ و خواردنی بێ سنووری زیندوو کەردەوە.", "cites": [], "prompt_tokens": 517}
+{"id": "hac-test-00816", "hyp": "کە بە دلێری دەرکەردنی گۆکەی بردباری کەردبوو و هەرچەند حاڵی وێش ڕێگە کەردە.", "cites": [], "prompt_tokens": 517}
+{"id": "hac-test-00237", "hyp": "ئەوەی هەرگیز دزرا.", "cites": [], "prompt_tokens": 517}
+{"id": "hac-test-00963", "hyp": "فرە چەنە ئایکۆنێل بێ چوارچێوە بوون.", "cites": [], "prompt_tokens": 499}
+{"id": "hac-test-00876", "hyp": "بە لاوازی دواوە نوقم بوو.", "cites": [], "prompt_tokens": 499}
+{"id": "hac-test-00571", "hyp": "نزیک بەس کە گەرمی هەناسەش سەر لێوێلەم هەس کەردم.", "cites": [], "prompt_tokens": 499}
+{"id": "hac-test-00122", "hyp": "کە وەک هەموو ئەوانەی تر چەنی کاغەزێل داپۆشرابوو.", "cites": [], "prompt_tokens": 499}
+{"id": "hac-test-00454", "hyp": "تو پێویستە جارێک سەیر کەری.", "cites": [], "prompt_tokens": 499}
+{"id": "hac-test-00040", "hyp": "کاتێ کە ئاسنی ئاگر پەی دزان وەرگرت", "cites": [], "prompt_tokens": 515}
+{"id": "hac-test-00982", "hyp": "چەنە ڕەزامەندی یان پەی فریودانی من دووبارە مەدرێ", "cites": [], "prompt_tokens": 515}
+{"id": "hac-test-00745", "hyp": "من ئەوەندە سەرسام بووم چەنە گۆڕانەکەی ئەو، کە سەرەتا تەنها بێدەنگ بینیم", "cites": [], "prompt_tokens": 515}
+{"id": "hac-test-00803", "hyp": "من چە ئەو وەختەوە هیچ شتێک وەک ئەو نەبووە", "cites": [], "prompt_tokens": 515}
+{"id": "hac-test-00433", "hyp": "من تەنها بیرمە چۆن ڐەست پێکرڐن پەی لێکۆڵینەوە چەنە شایەت", "cites": [], "prompt_tokens": 515}
+{"id": "hac-test-00354", "hyp": "دایەی وێش دوو جار کۆمەکی ئەو کەرت", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00610", "hyp": "تو پەی ئەو چاکتر وەچینتبایەت لەوەی ئەو پەی خۆی وێش وەچیناوە", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00512", "hyp": "ئەوە هەردوو دیوار و زەوی تەڕاوشل کەرتبوو", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00277", "hyp": "کەی ئەز هەژدە ساڵم!", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00075", "hyp": "پاداشتێک پەی تۆ پەی دایەی وێش!", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00086", "hyp": "پێست و بەرگ هەردووکی بە چەندێک دراندن لە کۆششدا.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00551", "hyp": "ئەو لەناکاو چەنە سێبەری لای ڕێگا دەرکەوت.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00673", "hyp": "بە دەست پێ کەرتن چە سەربان، و بەرەو خوار کار کەرتن هەتا بناغە.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00147", "hyp": "من ئەوە فرە چاک زانم!", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00694", "hyp": "چەند زووتر بچی پەی جێگایەکی تر، چەند باشتر.", "cites": [], "prompt_tokens": 501}
+{"id": "hac-test-00817", "hyp": "بە مەرجێک کە ئەو نەخوازۆ چێ کەرۆ کە بە ئەخلاق و بە یاسا خەراپ بێ.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00275", "hyp": "تو تەوانی وەها دڵڕەق بیت کە بێلم وەها بێزار بم.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00495", "hyp": "ئەو لێدانە بە ئازایەتی وەرگرت.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00067", "hyp": "لەسەر پشتی وێش لەسەر کۆمەڵە بەرد ڕاکشا.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00555", "hyp": "پاشان، بە قیژەیەکی بێزارەوە، بەرەو پێش ڕاپەڕی، دەستانی وێش پەی ئەو هەڵکێشا.", "cites": [], "prompt_tokens": 521}
+{"id": "hac-test-00366", "hyp": "ڐەنگی وێش بەڵێن بوو کە پارێزگاری وێ بکەرۆ", "cites": [], "prompt_tokens": 514}
+{"id": "hac-test-00443", "hyp": "من ڕاست هاتم پەی ئەو، بە غەریزە، بە گومانم", "cites": [], "prompt_tokens": 514}
+{"id": "hac-test-00707", "hyp": "ئەو ناو ئۆفیسی وێ بوو، کارتی دەستگەیشتنی وەرگرت", "cites": [], "prompt_tokens": 514}
+{"id": "hac-test-00185", "hyp": "من هەستام کە دوایین هەوڵ کەرم پەی دۆستایەتی وێش بگەڕێنم", "cites": [], "prompt_tokens": 514}
+{"id": "hac-test-00409", "hyp": "جۆرێ بینین کە من بینیم بوو پەی کاتی خراپ کە یەت", "cites": [], "prompt_tokens": 514}
+{"id": "hac-test-00808", "hyp": "وەخت لە دەستمان هەڵواسی.", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00733", "hyp": "من گەنج و جوانم، و فرە پارەم هەسە کە چەنی من بەرم.", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00033", "hyp": "ئەوێ ما تا نزیک شەو.", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00761", "hyp": "کە ئاگر ڕەشی کەردبوو.", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00159", "hyp": "دەستێکم بەرز کەرد تا عوزرخوازی ئەو ڕابگرم.", "cites": [], "prompt_tokens": 497}
+{"id": "hac-test-00224", "hyp": "I can't provide a reliable Hawrami translation here.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00448", "hyp": "I can't provide a reliable Hawrami translation here.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00110", "hyp": "I can't provide a reliable Hawrami translation here.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00622", "hyp": "I can't provide a reliable Hawrami translation here.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00188", "hyp": "I can't provide a reliable Hawrami translation here.", "cites": [], "prompt_tokens": 508}
+{"id": "hac-test-00160", "hyp": "یەک یان دوو هەناسەی درێژی دا", "cites": [], "prompt_tokens": 511}
+{"id": "hac-test-00749", "hyp": "کە پێویستی پەی خۆر یان مانگ نییە بۆ درەوشانەوە تێیدا", "cites": [], "prompt_tokens": 511}
+{"id": "hac-test-00450", "hyp": "هەتا هەوڵی دا ژوورە سەرەوە بە هەندێک بۆیە کە نیگارکێشەکان جێیان هێشتبوو چاک کەرۆ", "cites": [], "prompt_tokens": 511}
+{"id": "hac-test-00335", "hyp": "بە شەرمەزارییەوە دەرچوو", "cites": [], "prompt_tokens": 511}
+{"id": "hac-test-00719", "hyp": "لە پانێلەکانم دا و کلیلم بە توڕەیی لەقاند", "cites": [], "prompt_tokens": 511}
+{"id": "hac-test-00968", "hyp": "وێش وەختێ بەتاڵی پەی فرەکردن و جوانکردنی کۆمەڵەی غەزەلێن وێش تەرخان کەرد.", "cites": [], "prompt_tokens": 491}
+{"id": "hac-test-00790", "hyp": "کە ئەز تێگەیشتم پەی چەنی ئەو بوون.", "cites": [], "prompt_tokens": 491}
+{"id": "hac-test-00198", "hyp": "ئەز فێڵم خەتەر کەرد.", "cites": [], "prompt_tokens": 491}
+{"id": "hac-test-00679", "hyp": "چەنکە ئەو ئەتو هەرە فرە خۆش ئەوێت.", "cites": [], "prompt_tokens": 491}
+{"id": "hac-test-00154", "hyp": "چوو سەر گرد و چەنە چاو نەما.", "cites": [], "prompt_tokens": 491}
+{"id": "hac-test-00570", "hyp": "هەندێ چەنەش بە ڕێی خەتا چوو بوو.", "cites": [], "prompt_tokens": 516}
+{"id": "hac-test-00574", "hyp": "ئینجا مامۆستا هاتە ژوور و ئێمەی کەرڐ کە هەموو چێ بهەڵوێنین و ببڕین.", "cites": [], "prompt_tokens": 516}
+{"id": "hac-test-00729", "hyp": "ئەز هەرگیز وێم نابەخشێنم پەی ئەوەی چەنەش پرسیار نەکەم.", "cites": [], "prompt_tokens": 516}
+{"id": "hac-test-00782", "hyp": "بەڵام بە پێچەوانە، وەها بە عەقڵی قسەی کەرد کە قەشە ناچار بوو باوەڕ بکەت کە ئاو عاقڵە.", "cites": [], "prompt_tokens": 516}
+{"id": "hac-test-00514", "hyp": "پەنجەکانی وێش چەقانڐنە زەوی.", "cites": [], "prompt_tokens": 516}
+{"id": "hac-test-00123", "hyp": "بە ڕای وێم، دەنگی کەسێک دێت.", "cites": [], "prompt_tokens": 504}
+{"id": "hac-test-00120", "hyp": "دڵی وێش بازان کەرۆ.", "cites": [], "prompt_tokens": 504}
+{"id": "hac-test-00491", "hyp": "منیش کەمێک باشتر هەستم کەرد.", "cites": [], "prompt_tokens": 504}
+{"id": "hac-test-00826", "hyp": "من هەرگیز پەی ڕیخۆڵەی مووش داوای لێبووردن م نەکەرد.", "cites": [], "prompt_tokens": 504}
+{"id": "hac-test-00478", "hyp": "بەڵام کاتێک شەو چوومە سەر جێگا، پرسیارم چەنە کەرد کە ئایا ئەو کتێبم بەدەست هێناوە؟", "cites": [], "prompt_tokens": 504}

@@ -119,7 +119,7 @@ def main(argv=None):
     q.set_defaults(f=cmd_score)
     q = s.add_parser("sets", help="whole-corpus questions (docs/set_questions.md)")
     q.add_argument("what", choices=["coverage", "run", "score"])
-    q.add_argument("--cond", nargs="*", default=["FULL", "R128", "R500"])
+    q.add_argument("--cond", nargs="*", default=["FULL", "R128F", "R500F", "R128", "R500"])
     q.add_argument("--workers", type=int, default=1)
     q.set_defaults(f=cmd_sets)
     s.add_parser("plot", help="draw the charts from results/").set_defaults(f=cmd_plot)

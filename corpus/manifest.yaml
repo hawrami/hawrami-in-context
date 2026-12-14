@@ -102,7 +102,7 @@ blocks:
     title: Short everyday sentences, one grammar point each (Luhon, label H)
     note: Written for this project. The grammar point is in brackets.
     kind: parallel
-    source: "this repository (corpus/new_sentences.txt), written for this project and reviewed by a fluent Hawrami speaker"
+    source: "this repository (corpus/new_sentences.txt), written for this project: drafted with an AI assistant and reviewed by the author, who understands spoken Hawrami"
     licence: "MIT"
     publish: yes
   - key: LHN

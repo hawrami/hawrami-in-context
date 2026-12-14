@@ -12,7 +12,7 @@ the licence of its source. Full licence texts are in [`licenses/`](licenses).
 | `MONO.jsonl` | Ako Marani, [Hawrami Kurdish TTS dataset](https://mozilladatacollective.com/datasets/cml0wtouz026wno075aq7v201), Mozilla Data Collective; steward: University of Melbourne | [CC BY 4.0](licenses/CC-BY-4.0.txt) | Only the transcripts are used, as numbered entries. No audio is included. Encoding was normalised. |
 | `NT.jsonl` | Hawrami New Testament, translated from the Persian ULB by the translator listed as "shorsh", from [Bible Translation Tools](https://content.bibletranslationtools.org/shorsh); English from the [Berean Standard Bible](https://berean.bible) (public domain) | [CC BY-SA 4.0](licenses/CC-BY-SA-4.0.txt) | The Hawrami was paired with the English verses passage by passage. Pairs with an implausible length ratio were removed. Encoding was normalised. This adapted file is also CC BY-SA 4.0. |
 
-`scripts/fetch_books.py` also downloads 13,900 literary sentence pairs that are **not in this repo**: Sina Ahmadi, Razhan Hameed and Rico
+`scripts/fetch_books.py` also downloads 13,916 literary sentence pairs that are **not in this repo**: Sina Ahmadi, Razhan Hameed and Rico
 Sennrich, *Literary Translations and Synthetic Data for Machine Translation of Low-resourced Middle Eastern Languages*, IWSLT 2025,
 [DOLMA-NLP/bitext-mining](https://github.com/DOLMA-NLP/bitext-mining), CC BY 4.0 with the extra term "Use of the data to reconstruct any
 original literary work is not permitted." The script shuffles the rows and removes any that overlap the test set.

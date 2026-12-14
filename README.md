@@ -2,7 +2,7 @@
 
 Hawrami (ISO 639-3 `hac`) is an endangered Iranian language spoken along the Iran-Iraq border, with very little software that supports it. This project puts
 3.6 million tokens about it into one Savant prompt: a reference grammar, glossaries, transcribed stories, the New Testament, prose by
-a Hawrami writer, and about 25,000 translated sentences. Savant then translates in both directions and answers questions about the corpus as a
+a Hawrami writer, and about 20,000 other translated sentences. Savant then translates in both directions and answers questions about the corpus as a
 whole, such as which verbs in the verb list never occur in any story. Nothing is trained, and the whole-corpus version has no search index. Every answer cites
 numbered entries that you can open.
 
@@ -17,10 +17,11 @@ numbered entries that you can open.
 | 13 questions about the whole corpus, F1 | not run | **67%** | 28% plain, 86% filtered |
 
 - **The raw corpus makes the model much better at Hawrami:** about 8 chrF++ in each direction over the same model without it, with no training.
-- **On translation it nearly matches a strong retriever, which is slightly ahead.** The differences are within the error on the main test. On a second set of 36 everyday
+- **On translation it nearly matches a strong retriever, which is slightly ahead.** That retriever was built for this corpus and combines four rankers. The differences are within the error on the main test. On a second set of 36 everyday
   sentences the retriever was ahead by 3.3 points.
-- **On questions whose answer is a complete set, it loses to filtered search.** The filter takes the entries whose source, dialect or spelling label the question names.
-  Full context is far above plain search at 128K tokens. Plain search at 500K tokens (62%) is too close to call.
+- **On questions whose answer is a complete set, it is far ahead of plain search and behind filtered search.** With no filter written, one prompt scored 67% where plain 128K
+  search scored 28%. Plain search at 500K tokens (62%) is too close to call. A filter that keeps only the entries whose source, dialect or spelling label the question names
+  lifts 128K search to 86%. All 13 questions name their source by its code (such as NAR), so the filter always applies; a question in everyday words would not trigger it.
 - **More corpus isn't what drives the translation gain.** A random 128K tokens already gives most of it (chart below).
 
 So what full context offers here is simplicity: one prompt does both jobs, with no index to build and no filter to write. On this corpus that costs some accuracy and time
@@ -41,7 +42,7 @@ prompt. The scores above need that step.
 
 - **One 3.6-million-token prompt.** Savant counted 3,597,971 prompt tokens for a 25-sentence request. The corpus is never split or summarised.
 - **Stable prefix.** The corpus is rendered in a fixed order and is byte-identical on every call, and the question comes last, so
-  prompt caching can apply. Each request carries a `prompt_cache_key`; with it, 3,596,416 of 3,596,943 prompt tokens came from the cache.
+  prompt caching can apply. Each request carries a `prompt_cache_key`; with it, up to 3,596,800 of 3,596,999 prompt tokens came from the cache.
 - **Reasoning over reference material.** The prompt asks the model to settle gender, case, clitics, tense and negation from
   the grammar and to prefer wording that human translators used.
 - **Citations.** Each entry has an ID such as `PAR 812` or `HEW §4.1`. The server checks every cited ID against what the model was
@@ -80,7 +81,7 @@ Authors, versions and licences are under [Sources used directly](#sources-used-d
 Three small blocks were written for this project:
 
 - **New sentences** ([`corpus/new_sentences.txt`](corpus/new_sentences.txt)). 122 short everyday sentences, one grammar point each, written for
-  this project and reviewed by a fluent Hawrami speaker.
+  this project: drafted with an AI assistant and reviewed by the author, who understands spoken Hawrami.
 - **How Luhon differs** ([`corpus/luhon.md`](corpus/luhon.md)). The open grammar describes the Takht dialect, while most of the test sentences
   are Luhon. These 20 sections cover the differences, and every example is quoted from a PARME training row. The standard
   reference on Luhon, MacKenzie's 1966 grammar, is still in copyright, so none of its text is used. The client refuses to send a
@@ -177,7 +178,7 @@ These are means over the 13 questions. An empty answer counts as zero.
   links such numbers to their entries.
 - One item counted as wrong, the gloss "world", is arguably right. FULL and R128F both gave it, so it doesn't affect the comparison.
 
-Every question and answer is in the demo under "Recorded runs".
+Every question is in the demo under "Recorded runs" with the FULL and R128F answers. All five sets of answers are in [`results/runs/sets`](results/runs/sets).
 
 A script answers such a question exactly if somebody knows the question in advance and writes it. The task here is to ask in plain English.
 
@@ -188,8 +189,9 @@ A script answers such a question exactly if somebody knows the question in advan
   that, under a [written protocol](docs/protocol.md).
 - **Requests of equal size.** On validation, 5 sentences per request did better than 25 for R128 in both directions and for FULL into English (the only
   direction where FULL was tried at both sizes), so both use 5.
-- **Leakage.** Every corpus entry was compared with all 1,998 validation and test rows in English, Hawrami and Persian (exact
-  match, shared 6-word sequence, contained short sentence, or 80+ character similarity). Matches were dropped before packing.
+- **Leakage.** Every corpus entry outside the grammar, glossaries and verb list was compared with all 1,998 validation and test rows in English, Hawrami and Persian (exact
+  match, shared 6-word sequence, contained short sentence, or 80+ character similarity). Matches were dropped before packing. The
+  same filter, run later over those three, finds no match either.
 - **The retrieval baseline** searches the same entries with four rankers: BM25 on words, BM25 on character 4-grams, a
   consonant-skeleton match that lets an Arabic-script query find Latin-script glossaries, and multilingual sentence embeddings.
   Grammar and glossaries get their own share of the budget, and it always receives the working notes.
@@ -207,6 +209,8 @@ A script answers such a question exactly if somebody knows the question in advan
 - The corpus is mostly literary and biblical prose. Everyday speech is thin, especially for the Jawaru variety.
 - A full-context request is slow: in the test, the median was 223 seconds when the prompt cache hit (87 of 100 requests) and 450
   seconds when it missed. R128 took a median of 89 seconds. Queueing is not included.
+- The whole-corpus questions are slower still: 10 to 25 minutes each with FULL (median 15), none of them cached, against a median of about 2 minutes for R128F
+  ([`results/timing.json`](results/timing.json)).
 - Only one request of this size fits in the rate limit at a time, so the test covers 250 sentences per direction of the 999 available.
 
 ## Run it
@@ -215,7 +219,7 @@ A script answers such a question exactly if somebody knows the question in advan
 git clone https://github.com/hawrami/hawrami-in-context && cd hawrami-in-context
 uv sync --extra dev
 uv run hic serve                   # demo on http://127.0.0.1:8787; recorded runs need no key
-uv run pytest                      # 37 tests, no key needed; one is skipped in a fresh clone
+uv run pytest                      # 39 tests, no key needed; one is skipped in a fresh clone
 
 cp .env.example .env               # for live runs: add your Savant key, then: set -a; . ./.env; set +a
 uv run hic translate "The girl is eating an apple."
@@ -231,7 +235,7 @@ To repeat the evaluation:
 uv run hic pack                                       # sizes and the context hash
 uv run python scripts/fetch_books.py                  # adds the two book blocks; prints the hash d5235dad8076
 uv run hic eval FULL R128 C0 --split test --n 250 --batch 5 --effort low   # resumable
-uv run hic score
+uv run hic score                                      # in a fresh clone: scores the published outputs, changes nothing
 uv run hic sets run && uv run hic sets score          # the whole-corpus questions
 ```
 
@@ -245,9 +249,9 @@ uv run hic sets run && uv run hic sets score          # the whole-corpus questio
 | `app/` | Demo server and page. The API key stays on the server. |
 | `corpus/` | The corpus, its manifest and licences, the working notes, and the PARME validation and test rows |
 | `scripts/` | Corpus builders, the book loader, ground truth for the questions, demo recorder, blind listening sheet |
-| `results/` | Scores, charts, citation check |
+| `results/` | Scores, charts, citation check, request times, and the raw Savant outputs (`runs/`) |
 | `tests/` | Run offline |
-| `docs/` | Evaluation protocol and whole-corpus questions, both fixed before their runs; video script |
+| `docs/` | Evaluation protocol and whole-corpus questions, both fixed before their runs; what the demo video shows |
 
 ## Sources used directly
 
@@ -277,7 +281,7 @@ Everything by other people that this project uses. Full attribution and the chan
 | --- | --- | --- | --- |
 | [SubQ Savant](https://subq.ai) | `subq-savant-1.4` | commercial API | every answer |
 | [potion-multilingual-128M](https://huggingface.co/minishlab/potion-multilingual-128M), Minish | `73908c3` | MIT | embeddings in the retrieval baseline only |
-| Muse Glimmer 30B on [Fireworks AI](https://fireworks.ai) | `muse-glimmer-30b`, plus two fine-tunes from earlier work | not checked; no weights here | the "Glimmer" comparison rows; a fine-tune also wrote the first drafts of the 36 listening sentences |
+| Muse Glimmer 30B on [Fireworks AI](https://fireworks.ai) | `muse-glimmer-30b`, plus two fine-tunes from earlier work | hosted model; its licence was not looked up, and no weights or outputs are in this repo | the "Glimmer" comparison rows; a fine-tune also wrote the first drafts of the 36 listening sentences |
 | [fastembed](https://github.com/qdrant/fastembed), [sacreBLEU](https://github.com/mjpost/sacrebleu), [tiktoken](https://github.com/openai/tiktoken) and the packages in `pyproject.toml` | pinned in `uv.lock` | Apache-2.0, Apache-2.0, MIT | embeddings, scoring, token counts |
 | [Noto Naskh Arabic](https://github.com/notofonts/arabic) | included in `app/static/fonts` | [OFL 1.1](app/static/fonts/OFL.txt) | the demo page |
 | D. N. MacKenzie, *The Dialect of Awroman (Hawrāmān-ī Luhōn)*, Copenhagen 1966 | | in copyright | reference only; its text is not in this repo or in the prompt |

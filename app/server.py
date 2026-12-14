@@ -177,6 +177,8 @@ def answer(a: Ask, note=lambda s: None) -> dict:
 @app.post("/api/translate")
 def translate(a: Ask):
     global _calls
+    if not os.environ.get("SUBQ_API_KEY"):
+        raise HTTPException(400, "This page is running without a SubQ key, so live requests are off. Pick one of the recorded runs instead.")
     with _lock:
         if _calls >= MAX_CALLS:
             raise HTTPException(429, "This demo has used up its live calls. The recorded runs still work.")

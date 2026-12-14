@@ -2,7 +2,9 @@
 
 All systems in one direction are scored on the same sentences: the longest common prefix of the fixed evaluation
 order that FULL and the retrieval baseline have finished. Conditions that stopped earlier are scored on their own prefix and
-compared with FULL on that prefix, and the table says so."""
+compared with FULL on that prefix, and the table says so.
+
+Runs come from $HIC_PRIVATE_DIR/runs. Without any, the published outputs in results/runs are scored and printed, and results/ is not touched."""
 from __future__ import annotations
 
 import json
@@ -18,11 +20,20 @@ def name_key(n: str):
 
 
 def main(split: str = "test", base: str = "FULL", out_name: str | None = None) -> dict:
-    refs = score.references(split)
+    try:
+        refs = score.references(split)
+    except FileNotFoundError as e:
+        raise SystemExit(f"The reference sentences for {split!r} are not in the repository ({e.filename}). results/ was left unchanged.") from None
     order = [r["id"] for r in run_eval.split_rows(split)]
     res: dict = {"split": split, "metric": "chrF++ (sacrebleu, word order 2)", "directions": {}}
+    folder = pack.private_dir() / "runs" / split
+    published = not any(folder.glob("*.jsonl"))
+    if published:
+        folder = pack.ROOT / "results/runs" / split
+        if not any(folder.glob("*.jsonl")):
+            raise SystemExit(f"No runs to score for {split!r}: run `hic eval` first. results/ was left unchanged.")
     for d in ("hac-en", "en-hac"):
-        files = {p.name[: -len(f".{d}.jsonl")]: p for p in (pack.private_dir() / "runs" / split).glob(f"*.{d}.jsonl")}
+        files = {p.name[: -len(f".{d}.jsonl")]: p for p in folder.glob(f"*.{d}.jsonl")}
         runs = {n: score.hyps(p) for n, p in files.items()}
         prefix = {}
         for n, h in runs.items():
@@ -72,6 +83,10 @@ def main(split: str = "test", base: str = "FULL", out_name: str | None = None) -
                     "r128": round(score.corpus([runs["R128"][i]["hyp"] for i in x], [refs[i][tgt] for i in x])["chrf"], 1),
                     "full_minus_r128": score.paired([runs[base][i]["hyp"] for i in x], [runs["R128"][i]["hyp"] for i in x],
                                                     [refs[i][tgt] for i in x])} for g, x in groups.items() if len(x) > 5}
+    if published:
+        print(table_md(res, base))
+        print("Scored from the published outputs in results/runs, without the Glimmer rows. results/ was left unchanged.")
+        return res
     out = pack.ROOT / "results"
     out.mkdir(exist_ok=True)
     (out / f"{out_name or split}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
